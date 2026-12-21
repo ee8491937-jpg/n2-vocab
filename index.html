@@ -1079,9 +1079,392 @@ html[data-theme="cream"]{--hm-0:#fbe6ea;--hm-1:rgba(214,120,140,.25);--hm-2:rgba
   .author-note{padding:16px 16px 14px 20px}
 }
 @media(prefers-reduced-motion:reduce){.author-note{transition:none}}
+/* ===== 轻松熊 · 四叶草主题（v10） ===== */
+html[data-theme="bear"]{
+  --bg:#fff4e0;--bg2:#ffeac8;--surface:#fffdf7;--surface2:#fdf3e0;
+  --ink:#4a3322;--muted:#8a6a4a;--faint:#b79876;--line:#edd6b0;--line2:#f8ebd4;
+  --accent:#c8862f;--accent-soft:#fbe8c6;--accent-deep:#96591b;
+  --indigo:#6f9a3f;--indigo-soft:#eaf3da;
+  --green:#6fa83c;--green-soft:#e7f3d6;
+  --gold:#c8961f;--gold-soft:#fdf0c9;
+  --shadow:0 14px 36px rgba(150,100,40,.16);--shadow-sm:0 4px 14px rgba(150,100,40,.10);
+  --radius:24px;--chip:#fbeed6;
+  --glass:rgba(255,253,247,.82);--glass-2:rgba(255,253,247,.58);--glass-hi:rgba(255,255,255,.66);
+  --top-a:rgba(255,244,224,.92);--top-b:rgba(255,244,224,0);--wall-veil:#fff4e0;
+  --font-ui:"ZK KuaiLe","Zen Maru JP","Jua KR","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-jp:"Zen Maru JP","ZK KuaiLe","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+  --font-kr:"Jua KR","ZK KuaiLe","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+html[data-theme="bear"] body{
+  background:
+    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.10'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.10'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3C/svg%3E") 0 0/72px 72px,
+    radial-gradient(1100px 540px at 8% -10%,rgba(255,204,128,.40),transparent 62%),
+    radial-gradient(900px 520px at 100% 0%,rgba(170,214,120,.30),transparent 58%),
+    radial-gradient(860px 620px at 50% 112%,rgba(255,222,160,.42),transparent 62%),
+    linear-gradient(180deg,#fff8ea 0%,#ffefd6 100%);
+  background-attachment:fixed;
+  font-family:var(--font-ui);
+}html[data-theme="bear"] button,html[data-theme="bear"] input,html[data-theme="bear"] select,html[data-theme="bear"] textarea{font-family:var(--font-ui)}
+html[data-theme="bear"] input:focus-visible,html[data-theme="bear"] select:focus-visible,html[data-theme="bear"] textarea:focus-visible,html[data-theme="bear"] button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html[data-theme="bear"] ::selection{background:#fbe3bb}
+html[data-theme="bear"] .topbar{background:linear-gradient(180deg,rgba(255,244,224,.94) 65%,rgba(255,244,224,0))}
+html[data-theme="bear"] .logo{border-radius:14px;background:linear-gradient(135deg,#e6b063,#c8862f 60%,#e0ab5c);border:2px solid #fff;color:#fff;box-shadow:0 8px 18px rgba(200,134,47,.35);font-family:var(--font-jp);font-size:19px;font-weight:400}
+html[data-theme="bear"] .brand h1{font-family:var(--font-ui);font-weight:400;letter-spacing:1px;font-size:18px;color:var(--ink)}
+html[data-theme="bear"] .brand .sub{color:var(--muted)}
+html[data-theme="bear"] .save-pill{background:rgba(255,253,247,.82);border-color:var(--line);color:var(--muted);border-radius:99px}
+html[data-theme="bear"] .save-pill.ok i{box-shadow:0 0 0 3px rgba(124,179,66,.18)}
+html[data-theme="bear"] .save-pill.warn{border-color:#ecd3a0}
+html[data-theme="bear"] .save-pill.bad{border-color:#e3bd8e}
+html[data-theme="bear"] .icon-btn{border-color:var(--line);background:var(--surface);color:var(--accent-deep)}
+html[data-theme="bear"] .icon-btn:hover{color:var(--accent);border-color:#d4a24f;background:#fffaf0}
+html[data-theme="bear"] .banner{background:#fdf0d6;border-color:#ecd3a0;color:#7a5220;border-radius:18px}
+html[data-theme="bear"] .banner button{border-color:#ecd3a0;background:#fffaf0;color:#7a5220;border-radius:10px}
+html[data-theme="bear"] .banner button.solid{background:#c99444;border-color:#c99444;color:#fff}
+html[data-theme="bear"] .tabs{background:rgba(255,253,247,.80);border:1.5px solid #f0dcbc;border-radius:20px;padding:5px;gap:3px;box-shadow:0 6px 18px rgba(160,110,50,.10);backdrop-filter:blur(10px)}
+html[data-theme="bear"] .tab{border-radius:15px;color:var(--muted);font-size:13px;padding:7px 15px}
+html[data-theme="bear"] .tab.on{background:linear-gradient(135deg,#dfa64f,#c8862f);color:#fff;box-shadow:0 5px 14px rgba(200,134,47,.35);font-weight:400}
+html[data-theme="bear"] .tab:hover:not(.on){background:#fdf3e0;color:var(--accent-deep)}
+
+/* home */
+html[data-theme="bear"] .home-hero{background:linear-gradient(135deg,var(--glass-hi),transparent 60%),linear-gradient(160deg,#fffdf7 0%,#fff6e8 100%);border:1.5px solid #edd6b0;border-radius:28px;box-shadow:0 18px 40px rgba(160,110,50,.16);padding:26px 28px}
+html[data-theme="bear"] .home-hero::after{background:radial-gradient(circle,rgba(255,200,120,.42),transparent 70%)}
+html[data-theme="bear"] .hh-date{color:var(--accent-deep);letter-spacing:1px;font-size:12px}
+html[data-theme="bear"] .hh-greet{font-family:var(--font-ui);font-weight:400;font-size:27px;letter-spacing:.6px;color:var(--ink)}
+html[data-theme="bear"] .hh-sub{color:var(--muted)}
+html[data-theme="bear"] .hh-sub b{color:var(--accent-deep);font-weight:400}
+html[data-theme="bear"] .hh-stat{background:#fffaf0;border:1px solid #f0dcbc;border-radius:16px}
+html[data-theme="bear"] .hh-stat b{color:var(--ink);font-weight:400}
+html[data-theme="bear"] .btn{border-radius:14px;border-color:var(--line);background:var(--surface);font-weight:400;white-space:nowrap}
+html[data-theme="bear"] .btn.primary{background:linear-gradient(135deg,#dfa64f,#c8862f);border-color:transparent;color:#fff;box-shadow:0 8px 20px rgba(200,134,47,.32);border-radius:16px}
+html[data-theme="bear"] .btn.primary:hover{box-shadow:0 10px 24px rgba(200,134,47,.42)}
+html[data-theme="bear"] .btn.accent{background:linear-gradient(135deg,#d3923a,#b87428);border-color:transparent;color:#fff}
+html[data-theme="bear"] .btn.ghost{background:transparent;color:var(--muted);box-shadow:none}
+html[data-theme="bear"] .btn.danger{border-color:#e3bd8e;background:#fdf6e6;color:var(--accent-deep)}
+html[data-theme="bear"] .btn:disabled{opacity:.45;box-shadow:none;transform:none}
+html[data-theme="bear"] .hm{border-radius:22px;border:1.5px solid #edd6b0;background:var(--surface);box-shadow:0 6px 16px rgba(160,110,50,.09);padding:16px 17px 15px}
+html[data-theme="bear"] .hm:hover{border-color:#d9a95e;box-shadow:0 14px 30px rgba(160,110,50,.18)}
+html[data-theme="bear"] .hm-ic{border-radius:12px}
+html[data-theme="bear"] .hm-t{font-weight:400;letter-spacing:.4px}
+html[data-theme="bear"] .hm-study .hm-ic{background:#fbe3c2;color:#b06a24}
+html[data-theme="bear"] .hm-browse .hm-ic{background:#edf4dc;color:#6f8a3c}
+html[data-theme="bear"] .hm-lookup .hm-ic{background:#e9f4d8;color:#5e9a2e}
+html[data-theme="bear"] .hm-notes .hm-ic{background:#fdf0d2;color:#b8862f}
+html[data-theme="bear"] .hm-stats .hm-ic{background:#fdf0d2;color:#b8862f}
+html[data-theme="bear"] .hm-set .hm-ic{background:#fdf3e0;color:#a35f1e}
+html[data-theme="bear"] .hm-v{font-weight:400;color:var(--ink)}
+html[data-theme="bear"] .hq-head h3{font-weight:400;font-size:16px;letter-spacing:.5px}
+html[data-theme="bear"] .hq-card{border-radius:24px;border:1.5px solid #edd6b0;background:var(--surface);padding:17px 19px 13px 22px;box-shadow:0 8px 20px rgba(160,110,50,.10)}
+html[data-theme="bear"] .hq-card::before{width:4px;top:20px;bottom:20px;border-radius:0 4px 4px 0}
+html[data-theme="bear"] .hq-jp::before{background:linear-gradient(180deg,#d99a45,#f2c230)}
+html[data-theme="bear"] .hq-kr::before{background:linear-gradient(180deg,#a9c98a,#d9c48a)}
+html[data-theme="bear"] .hq-lang{font-weight:400}
+html[data-theme="bear"] .hq-flag{border-radius:99px;padding:0 9px;height:20px;font-weight:400}
+html[data-theme="bear"] .hq-jp .hq-flag{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .hq-kr .hq-flag{background:#edf4dc;color:#6f8a3c}
+html[data-theme="bear"] .hq-text{font-family:var(--font-jp);font-size:18px;font-weight:400;line-height:1.7;color:var(--ink)}
+html[data-theme="bear"] .hq-kr .hq-text{font-family:var(--font-kr);line-height:1.8}
+html[data-theme="bear"] .hq-read{font-family:var(--font-jp);color:var(--indigo);font-size:12.5px}
+html[data-theme="bear"] .hq-zh{font-family:var(--font-ui);color:var(--muted);line-height:1.7}
+html[data-theme="bear"] .hq-src{color:var(--faint)}
+html[data-theme="bear"] .hq-foot button{border-radius:99px;background:#fdf6e6;border-color:#f0dcbc;color:var(--muted)}
+html[data-theme="bear"] .hq-foot button:hover{color:var(--accent-deep);border-color:#d4a24f}
+html[data-theme="bear"] .home-foot{color:var(--faint)}
+
+/* study */
+html[data-theme="bear"] .progress-track{background:#f3e3c8;height:8px}
+html[data-theme="bear"] .progress-track i{background:linear-gradient(90deg,#d99a45,#c8862f 55%,#e9b45a)}
+html[data-theme="bear"] .queue-meta{color:var(--muted)}
+html[data-theme="bear"] .queue-meta b{color:var(--accent-deep);font-weight:400}
+html[data-theme="bear"] .study-card{
+  background:linear-gradient(150deg,#fffdf8 0%,#fff8ec 100%);
+  border:1.5px solid #f0dcbc;border-radius:28px;
+  box-shadow:0 18px 44px rgba(160,110,50,.17),inset 0 2px 0 #fff;
+  padding:26px 28px 24px;
+}
+html[data-theme="bear"] .study-card::before{content:"";position:absolute;right:14px;bottom:12px;width:74px;height:74px;background-image:radial-gradient(rgba(214,150,70,.55) 2.2px,transparent 2.5px);background-size:15px 15px;opacity:.6;pointer-events:none;-webkit-mask-image:radial-gradient(circle at 70% 70%,#000 30%,transparent 72%);mask-image:radial-gradient(circle at 70% 70%,#000 30%,transparent 72%)}
+html[data-theme="bear"] .study-card::after{width:4px;top:26px;bottom:26px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,#d99a45,#f2c230)}
+html[data-theme="bear"] .study-card:hover{border-color:#d9a95e}
+html[data-theme="bear"] .badge{border-radius:99px;padding:2px 9px;font-weight:400;letter-spacing:.3px;background:var(--chip);color:var(--muted)}
+html[data-theme="bear"] .badge.lv-N2{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .badge.lv-N3{background:#edf4dc;color:#6f8a3c}
+html[data-theme="bear"] .badge.lv-N4{background:#fdf0d2;color:#b17f33}
+html[data-theme="bear"] .badge.st-due{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .badge.st-learning{background:#edf4dc;color:#6f8a3c}
+html[data-theme="bear"] .badge.st-mastered{background:#e9f4d8;color:#5e9a2e}
+html[data-theme="bear"] .badge.st-again{background:#fdf0d2;color:#b17f33}
+html[data-theme="bear"] .speak-btn{border-color:#f0dcbc;background:#fffaf0;color:var(--accent)}
+html[data-theme="bear"] .speak-btn:hover{background:#fdf3e0;border-color:#d9a95e}
+html[data-theme="bear"] .word-main{font-family:var(--font-jp);font-weight:400;letter-spacing:.04em;color:#3f2c1c;text-shadow:0 2px 0 #fff,0 8px 18px rgba(200,134,47,.16)}
+html[data-theme="bear"] .flip-hint{color:var(--faint)}
+html[data-theme="bear"] .word-back{padding-top:22px}
+html[data-theme="bear"] .wb-word{font-family:var(--font-jp);font-weight:400;color:#3f2c1c}
+html[data-theme="bear"] .wb-reading{font-family:var(--font-jp);color:var(--accent-deep);font-weight:400}
+html[data-theme="bear"] .answer{border-top:1.5px dashed #f0dcbc}
+html[data-theme="bear"] .ans-label{background:#fdf3e0;color:var(--accent-deep);border-radius:99px;padding:2px 8px;font-weight:400}
+html[data-theme="bear"] .cn{font-family:var(--font-ui);font-size:18px;font-weight:400;color:var(--ink)}
+html[data-theme="bear"] .ko{font-family:var(--font-kr);font-weight:400;color:#6f8a3c;font-size:15.5px}
+html[data-theme="bear"] .ex{font-family:var(--font-jp);font-size:14px;color:#7a5a3c;line-height:1.7}
+html[data-theme="bear"] .note{font-family:var(--font-ui);color:#a3702a;background:#fdf0d6;border-radius:11px;padding:6px 10px}
+html[data-theme="bear"] .stage-line{color:var(--faint)}
+html[data-theme="bear"] .note-bar{background:#fffaf0;border:1.5px dashed #e3c79c;border-radius:16px;padding:8px 12px 7px}
+html[data-theme="bear"] .note-bar:focus-within{border-style:solid;border-color:#cfa05a;background:#fffdf8;box-shadow:0 0 0 3px rgba(200,134,47,.12)}
+html[data-theme="bear"] .note-label{color:#96591b;font-weight:400}
+html[data-theme="bear"] .note-state{color:var(--faint)}
+html[data-theme="bear"] .note-input{font-family:var(--font-ui)}
+html[data-theme="bear"] .wr-note{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .rate-btn{border-radius:18px;border:1.5px solid #f0dcbc;min-height:68px;box-shadow:0 4px 12px rgba(160,110,50,.08);background:var(--surface)}
+html[data-theme="bear"] .rate-btn b{font-weight:400;font-size:14.5px}
+html[data-theme="bear"] .rate-btn small{font-size:10.5px}
+html[data-theme="bear"] .rate-btn kbd{border-radius:6px;background:rgba(255,255,255,.75);border-color:rgba(0,0,0,.06);color:var(--faint)}
+html[data-theme="bear"] .rate-btn.again{background:linear-gradient(180deg,#fbe8c6,#f6dcb0);border-color:#e6c193;color:#8a4a16}
+html[data-theme="bear"] .rate-btn.again small{color:#a87848}
+html[data-theme="bear"] .rate-btn.hard{background:linear-gradient(180deg,#fdf3dc,#fbe4b4);border-color:#f0d090;color:#946522}
+html[data-theme="bear"] .rate-btn.hard small{color:#b28a4d}
+html[data-theme="bear"] .rate-btn.good{background:linear-gradient(180deg,#ecf6dc,#d6ecb8);border-color:#bfe09a;color:#4f8a26}
+html[data-theme="bear"] .rate-btn.good small{color:#7aa84e}
+html[data-theme="bear"] .rate-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(160,110,50,.18)}
+html[data-theme="bear"] .ghost-btn{background:rgba(255,253,247,.7);border-color:var(--line);border-radius:99px;color:var(--muted);padding:4px 12px;white-space:nowrap}
+html[data-theme="bear"] .ghost-btn:hover{border-color:#d4a24f;color:var(--accent-deep)}
+html[data-theme="bear"] .keyhint{color:var(--faint)}
+html[data-theme="bear"] .keyhint kbd{background:#fffaf0;border-color:var(--line);border-radius:6px}
+html[data-theme="bear"] .side-card{background:rgba(255,253,247,.86);border:1.5px solid #edd6b0;border-radius:22px;padding:15px 16px;box-shadow:0 6px 16px rgba(160,110,50,.08)}
+html[data-theme="bear"] .side-title{font-weight:400;letter-spacing:.5px;font-size:12.5px;color:var(--ink)}
+html[data-theme="bear"] .ms{border-radius:14px;border-color:#f3e3c8;background:#fffaf0}
+html[data-theme="bear"] .ms:hover{border-color:#d9a95e}
+html[data-theme="bear"] .ms b{font-weight:400;color:var(--accent-deep)}
+html[data-theme="bear"] .recent-item{border-bottom-color:#f5e7cf}
+html[data-theme="bear"] .ri-word{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .ri-kind{font-weight:400}
+html[data-theme="bear"] .ri-kind.good{background:#e9f4d8;color:#5e9a2e}
+html[data-theme="bear"] .ri-kind.hard{background:#fdf0d2;color:#b17f33}
+html[data-theme="bear"] .ri-kind.again{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .done-mark{background:linear-gradient(135deg,#fbe8c6,#e9f4d8);color:#96591b;box-shadow:0 8px 18px rgba(200,134,47,.18)}
+html[data-theme="bear"] .done-card h2{font-weight:400;letter-spacing:.6px}
+html[data-theme="bear"] .done-pending{background:#fdf0d6;color:#9a6a26;border-radius:14px}
+html[data-theme="bear"] .empty-mini{color:var(--faint)}
+
+/* browse / lookup / notes / stats */
+html[data-theme="bear"] .page-head h2{font-weight:400;font-size:22px;letter-spacing:.6px;color:var(--ink)}
+html[data-theme="bear"] .page-head p{color:var(--muted);line-height:1.7}
+html[data-theme="bear"] .filters input,html[data-theme="bear"] .filters select,html[data-theme="bear"] .lk-search input,html[data-theme="bear"] .wf-field input,html[data-theme="bear"] .wf-field select,html[data-theme="bear"] .wf-field textarea,html[data-theme="bear"] textarea,html[data-theme="bear"] .set-select{border:1.5px solid #edd6b0;border-radius:14px;background:#fffdf8;color:var(--ink)}
+html[data-theme="bear"] .filters input:focus,html[data-theme="bear"] .filters select:focus,html[data-theme="bear"] .lk-search input:focus,html[data-theme="bear"] .wf-field input:focus,html[data-theme="bear"] .wf-field textarea:focus,html[data-theme="bear"] .set-select:focus{border-color:#cfa05a;box-shadow:0 0 0 3px rgba(200,134,47,.12);outline:none}
+html[data-theme="bear"] .word-row{border-radius:16px;border:1.5px solid #edd6b0;background:var(--surface);padding:11px 14px}
+html[data-theme="bear"] .word-row:hover{border-color:#d9a95e;box-shadow:0 8px 18px rgba(160,110,50,.14)}
+html[data-theme="bear"] .wr-word{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .wr-reading{font-family:var(--font-jp);color:var(--indigo);font-size:12px}
+html[data-theme="bear"] .wr-cn{font-family:var(--font-ui)}
+html[data-theme="bear"] .status-tag{font-weight:400;padding:2px 9px}
+html[data-theme="bear"] .status-tag.st-new{background:var(--chip);color:var(--muted)}
+html[data-theme="bear"] .status-tag.st-due{background:#fbe8c6;color:#96591b}
+html[data-theme="bear"] .status-tag.st-learning{background:#edf4dc;color:#6f8a3c}
+html[data-theme="bear"] .status-tag.st-mastered{background:#e9f4d8;color:#5e9a2e}
+html[data-theme="bear"] .status-tag.st-again{background:#fdf0d2;color:#b17f33}
+html[data-theme="bear"] .empty-state{background:rgba(255,253,247,.7);border:1.5px dashed #e3c79c;border-radius:20px}
+html[data-theme="bear"] .lk-card{border-radius:22px;border:1.5px solid #edd6b0;box-shadow:0 8px 20px rgba(160,110,50,.10)}
+html[data-theme="bear"] .lk-word{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .lk-read{font-family:var(--font-jp);color:var(--muted)}
+html[data-theme="bear"] .lk-lab{background:#fdf3e0;color:#96591b;border-radius:99px;font-weight:400}
+html[data-theme="bear"] .lk-zh{font-weight:400}
+html[data-theme="bear"] .lk-ko{font-family:var(--font-kr);font-weight:400;color:#6f8a3c}
+html[data-theme="bear"] .lk-ex{font-family:var(--font-jp);color:#7a5a3c}
+html[data-theme="bear"] .lk-exz{color:var(--muted)}
+html[data-theme="bear"] .lk-chip{border-radius:99px;background:#fffaf0;border-color:var(--line)}
+html[data-theme="bear"] .lk-chip:hover{border-color:#cfa05a;color:var(--accent-deep)}
+html[data-theme="bear"] .lk-credit{border-top:1px dashed #f0dcbc;color:var(--faint)}
+html[data-theme="bear"] .lk-empty{border-radius:20px;border:1.5px dashed #e3c79c}
+html[data-theme="bear"] .ltk{border-bottom-color:rgba(200,134,47,.55)}
+html[data-theme="bear"] .ltk:hover{background:rgba(200,134,47,.12)}
+html[data-theme="bear"] .note-card{border-radius:20px;border:1.5px solid #edd6b0;box-shadow:0 6px 16px rgba(160,110,50,.08)}
+html[data-theme="bear"] .nc-w{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .nc-r{font-family:var(--font-jp);color:var(--indigo)}
+html[data-theme="bear"] .nc-ko{font-family:var(--font-kr);font-weight:400;color:#6f8a3c}
+html[data-theme="bear"] .stat-card{border-radius:18px;border:1.5px solid #edd6b0}
+html[data-theme="bear"] .stat-card b{font-weight:400;color:var(--ink)}
+html[data-theme="bear"] .panel-title{font-weight:400;letter-spacing:.5px}
+html[data-theme="bear"] .bar-track{background:#f3e3c8}
+html[data-theme="bear"] .log-word{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .log-row{border-bottom-color:#f5e7cf}
+html[data-theme="bear"] .stat-row{border-radius:13px;background:#fffaf0;border-color:#f3e3c8}
+
+/* settings */
+html[data-theme="bear"] .set-card{border-radius:24px;border:1.5px solid #edd6b0;box-shadow:0 8px 22px rgba(160,110,50,.09);padding:18px}
+html[data-theme="bear"] .set-card h3{font-weight:400;letter-spacing:.5px;font-size:15px}
+html[data-theme="bear"] .set-card h3 .num{background:linear-gradient(135deg,#dfa64f,#c8862f);color:#fff;font-weight:400}
+html[data-theme="bear"] .set-row{border-bottom:1px dashed #f3e3c8;padding:10px 0}
+html[data-theme="bear"] .set-info b{font-weight:400;font-size:13px}
+html[data-theme="bear"] .set-info span{color:var(--muted);line-height:1.6}
+html[data-theme="bear"] .seg{background:#fdf3e0;border-radius:12px;padding:3px}
+html[data-theme="bear"] .seg button{border-radius:9px;color:var(--muted);font-weight:400}
+html[data-theme="bear"] .seg button.on{background:#fff;color:var(--accent-deep);font-weight:400;box-shadow:0 2px 6px rgba(160,110,50,.2)}
+html[data-theme="bear"] .switch i{background:#e6d0b0}
+html[data-theme="bear"] .switch input:checked + i{background:linear-gradient(135deg,#dfa64f,#c8862f)}
+html[data-theme="bear"] .switch i::after{box-shadow:0 1px 3px rgba(150,100,40,.3)}
+html[data-theme="bear"] .range-wrap input[type=range]{accent-color:var(--accent)}
+html[data-theme="bear"] .status-line{border-radius:12px;border-color:#f3e3c8;background:#fffaf0}
+html[data-theme="bear"] .status-line.ok{color:#5e9a2e;background:#eef6e2;border-color:#cfe6ad}
+html[data-theme="bear"] .status-line.warn{color:#946522;background:#fdf0d6;border-color:#ecd3a0}
+html[data-theme="bear"] .status-line.bad{color:#8a4a16;background:#fdf0dc;border-color:#e6c193}
+html[data-theme="bear"] code{background:#fdf3e0;color:#8a4a16;border-radius:6px}
+html[data-theme="bear"] .danger-zone{border-color:#e3bd8e;background:#fffaf0}
+html[data-theme="bear"] .hint{line-height:1.75}
+html[data-theme="bear"] .wf-note{background:#fffaf0;border-color:#f3e3c8;border-radius:14px}
+html[data-theme="bear"] .wf-field label{color:var(--muted);font-weight:400}
+html[data-theme="bear"] .wf-field.bad input,html[data-theme="bear"] .wf-field.bad textarea{border-color:#d99a6a;background:#fdf0dc}
+
+/* modal / toast / lyric */
+html[data-theme="bear"] .mask{background:rgba(74,48,20,.42);backdrop-filter:blur(5px)}
+html[data-theme="bear"] .modal{border-radius:26px;background:var(--surface);border:1.5px solid #f0dcbc;box-shadow:0 26px 70px rgba(80,50,20,.28);padding:22px}
+html[data-theme="bear"] .modal-word{font-family:var(--font-jp);font-weight:400}
+html[data-theme="bear"] .modal-reading{font-family:var(--font-jp);color:var(--indigo)}
+html[data-theme="bear"] .detail-row{border-top:1px dashed #f0dcbc}
+html[data-theme="bear"] .detail-row .dl{color:var(--accent-deep);font-weight:400;letter-spacing:.5px}
+html[data-theme="bear"] .detail-row p.ex{font-family:var(--font-jp);color:#7a5a3c}
+html[data-theme="bear"] .detail-row p.ko{font-family:var(--font-kr);font-weight:400;color:#6f8a3c}
+html[data-theme="bear"] .help-list{color:#5f4630;line-height:1.9}
+html[data-theme="bear"] .help-key{background:#fffaf0;border-color:#f3e3c8;border-radius:11px}
+html[data-theme="bear"] .help-key kbd{background:#fff;border-color:var(--line);border-radius:6px}
+html[data-theme="bear"] #toast{background:linear-gradient(135deg,#5c3f28,#4a3322);color:#fdf6e6;box-shadow:0 12px 30px rgba(80,50,25,.35)}
+html[data-theme="bear"] body.dragging::after{background:rgba(255,244,224,.96);border-color:var(--accent);color:var(--accent-deep);border-radius:22px}
+html[data-theme="bear"] .lyric-box{background:#fdf6e6;border:1.5px solid #f0dcbc;border-radius:18px;padding:10px 13px 9px}
+html[data-theme="bear"] .lyric-title{color:#96591b;font-weight:400;letter-spacing:.5px}
+html[data-theme="bear"] .lyric-title span{color:var(--muted)}
+html[data-theme="bear"] .lyric-item{border-top:1px dashed rgba(200,134,47,.28)}
+html[data-theme="bear"] .lyric-line{font-family:var(--font-jp);color:var(--ink);line-height:1.75}
+html[data-theme="bear"] .lyric-line mark{background:linear-gradient(transparent 58%,rgba(255,196,90,.6) 58%);font-weight:400}
+html[data-theme="bear"] .lyric-tag{background:#fff;border-color:#ecd3b0;color:#8f5a26;border-radius:99px;font-weight:400}
+html[data-theme="bear"] .lyric-src{color:var(--muted)}
+html[data-theme="bear"] .lyric-note{color:var(--faint)}
+html[data-theme="bear"] .theme-pop{border-radius:20px;border:1.5px solid #edd6b0;box-shadow:0 16px 40px rgba(150,100,40,.22)}
+html[data-theme="bear"] .tp-item{border-radius:14px}
+html[data-theme="bear"] .tp-item.on{background:#fbe8c6;border-color:#e6c193}
+html[data-theme="bear"] .tp-item b{font-weight:400}
+html[data-theme="bear"] .tp-item.tp-go{font-weight:400;color:var(--accent-deep);border-color:#ecd3b0;background:#fffaf0}
+html[data-theme="bear"] .ap-title{font-weight:400;letter-spacing:.5px}
+html[data-theme="bear"] .tcard{border-color:#edd6b0;border-radius:20px}
+html[data-theme="bear"] .tcard.on{border-color:var(--accent);box-shadow:0 0 0 3px #fbe8c6}
+html[data-theme="bear"] .tcard-tx b{font-weight:400}
+html[data-theme="bear"] .wp{border-radius:16px;border-color:#edd6b0}
+html[data-theme="bear"] .wp.on{border-color:var(--accent);box-shadow:0 0 0 3px #fbe8c6}
+html[data-theme="bear"] .wp b{font-weight:400}
+/* 轻松熊主题：四叶草小装饰 */
+html[data-theme="bear"] .logo{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%23ffffff'%20fill-opacity='.92'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%23ffffff'%20stroke-opacity='.92'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3Ccircle%20cx='12'%20cy='12'%20r='1.3'%20fill='%23c8862f'/%3E%3C/svg%3E"),linear-gradient(135deg,#e0a95a,#b87428 58%,#c8862f);background-size:13px 13px,cover;background-position:right 2px bottom 2px,center;background-repeat:no-repeat}
+html[data-theme="bear"] .brand h1::after{content:"";display:inline-block;width:14px;height:14px;margin-left:5px;vertical-align:-2px;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.92'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.92'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3Ccircle%20cx='12'%20cy='12'%20r='1.3'%20fill='%23fff8e6'/%3E%3C/svg%3E") center/contain no-repeat}
+html[data-theme="bear"] .home-hero::after{right:-26px;top:-22px;width:168px;height:168px;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.92'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.92'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3Ccircle%20cx='12'%20cy='12'%20r='1.3'%20fill='%23fff8e6'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.22;transform:rotate(12deg)}
+html[data-theme="bear"] .hq-card::after{content:"";position:absolute;right:12px;top:12px;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.92'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.92'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3Ccircle%20cx='12'%20cy='12'%20r='1.3'%20fill='%23fff8e6'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.32;pointer-events:none}
+html[data-theme="bear"] .study-card::before{width:88px;height:88px;right:12px;bottom:10px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.42'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.42'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3C/svg%3E");background-size:23px 23px;opacity:.62}
+html[data-theme="bear"] .rate-btn.again{background:linear-gradient(180deg,#f9dfc8,#f2c9a8);border-color:#e3b18c;color:#9a4a22}
+html[data-theme="bear"] .rate-btn.again small{color:#b57550}
+html[data-theme="bear"] .author-note{background:linear-gradient(135deg,#fffdf7,#fff7e6);border-color:#edd6b0;border-radius:24px;box-shadow:0 8px 20px rgba(160,110,50,.10)}
+html[data-theme="bear"] .author-note::before{background:linear-gradient(180deg,#c8862f,rgba(200,134,47,.15))}
+html[data-theme="bear"] .author-note .an-seal{background:linear-gradient(135deg,#dfa64f,#b87428);font-family:var(--font-jp);font-weight:400;border-radius:9px}
+html[data-theme="bear"] .author-note .an-title{font-weight:400;letter-spacing:.6px}
+html[data-theme="bear"] .author-note .an-excerpt{font-family:var(--font-ui)}
+html[data-theme="bear"] .author-note .an-more{font-weight:400}
+html[data-theme="bear"] .author-note .an-letter{border-radius:16px}
+html[data-theme="bear"] .tp-sw.sw-bear{background:linear-gradient(135deg,#fff3dd 38%,#c8862f 39%,#7cb342 70%)}
+html[data-theme="bear"] .tcard-pv.pv-bear{--pv-card:#fffdf7;--pv-accent:#c8862f;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.42'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.42'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3C/svg%3E") 0 0/20px 20px,linear-gradient(135deg,#ffe9c4,#f7d08e)}
+
+
+/* ===== v10: 宠物自定义（预设 / 上传抠图 / 相框 / 台词）+ 轻松熊主题控件 ===== */
+.theme-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tp-sw.sw-bear{background:linear-gradient(135deg,#fff3dd 38%,#c8862f 39%,#7cb342 70%)}
+.tcard-pv.pv-bear{--pv-card:#fffdf7;--pv-accent:#c8862f;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cg%20fill='%237cb342'%20fill-opacity='.42'%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(90%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(180%2012%2012)'/%3E%3Cpath%20d='M12%2011.5C9.6%209.4%206.5%207.6%206.9%205.1%207.2%203.3%2010.2%203.1%2012%205.5%2013.8%203.1%2016.8%203.3%2017.1%205.1%2017.5%207.6%2014.4%209.4%2012%2011.5Z'%20transform='rotate(270%2012%2012)'/%3E%3C/g%3E%3Cpath%20d='M12%2012.8C12.5%2016.4%2011.8%2019.6%209.2%2022'%20fill='none'%20stroke='%235e9a2e'%20stroke-opacity='.42'%20stroke-width='1.8'%20stroke-linecap='round'/%3E%3C/svg%3E") 0 0/20px 20px,linear-gradient(135deg,#ffe9c4,#f7d08e)}
+html[data-theme="bear"]{--hm-0:#f4e6cb;--hm-1:rgba(124,179,66,.28);--hm-2:rgba(124,179,66,.5);--hm-3:rgba(124,179,66,.74);--hm-4:#6fa83c}
+html[data-theme="bear"] #petMenu{border-radius:20px;padding:7px}
+html[data-theme="bear"] #petMenu button{border-radius:14px;font-weight:400;font-size:14px}
+html[data-theme="bear"] .pet-bubble-inner{border-radius:22px}
+html[data-theme="bear"] #petSizeTag{font-weight:400;font-size:12px}
+
+/* 相框模式的宠物：圆角白边小卡片 */
+#pet.framed #petImg{border-radius:24px;border:4px solid #fff;background:#fff;box-shadow:0 10px 24px rgba(64,48,24,.26)}
+html[data-theme="dark"] #pet.framed #petImg{box-shadow:0 10px 26px rgba(0,0,0,.55)}
+#pet.framed .pet-shadow{bottom:2px;width:64%}
+#petBubbleEmo:empty{display:none}
+body.pet-up-open{overflow:hidden}
+
+/* 设置里：形象选择 */
+.pet-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin:2px 0 9px}
+.pet-opt{position:relative}
+.pet-opt-main{display:flex;flex-direction:column;align-items:center;gap:3px;width:100%;padding:9px 6px 8px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface);cursor:pointer;text-align:center;min-height:0;transition:transform .14s ease,border-color .14s ease,box-shadow .14s ease}
+.pet-opt-main:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.pet-opt.on .pet-opt-main{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.pet-opt-main b{font-size:12px;font-weight:700;color:var(--ink);line-height:1.3}
+.pet-opt-main small{font-size:10px;color:var(--muted);line-height:1.35}
+.pet-opt.on .pet-opt-main b::after{content:" ✓";color:var(--accent);font-weight:800}
+.pet-thumb{width:58px;height:58px;display:grid;place-items:center;border-radius:13px;background:var(--surface2);overflow:hidden}
+.pet-thumb img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.pet-opt-del{position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0;min-height:0;box-shadow:var(--shadow-sm)}
+.pet-opt-del:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+.pet-look-acts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pet-look-hint{margin:2px 0 8px}
+
+/* 设置里：自定义台词 */
+.pet-lines{border:1px dashed var(--line);border-radius:14px;padding:0 12px;background:var(--surface2);margin-top:4px}
+.pet-lines summary{list-style:none;cursor:pointer;padding:10px 0;display:flex;flex-direction:column;gap:2px}
+.pet-lines summary::-webkit-details-marker{display:none}
+.pet-lines summary b{font-size:12.5px;font-weight:700;color:var(--ink)}
+.pet-lines summary b::before{content:"▸ ";color:var(--accent)}
+.pet-lines[open] summary b::before{content:"▾ "}
+.pet-lines summary small{font-size:11px;color:var(--muted);font-weight:400;line-height:1.5}
+.pet-lines-body{padding:0 0 12px;display:flex;flex-direction:column;gap:4px}
+.pet-line-lab{font-size:11.5px;font-weight:700;color:var(--accent-deep);margin-top:6px}
+.pet-lines textarea{width:100%;min-height:54px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:12.5px/1.6 var(--font-ui,"PingFang SC","Microsoft YaHei",sans-serif);padding:7px 10px}
+.pet-lines textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.pet-lines-acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+html[data-theme="cream"] .pet-opt-main{border-color:#f7d9df;border-radius:18px}
+html[data-theme="cream"] .pet-opt-main b{font-weight:400}
+html[data-theme="cream"] .pet-lines{border-color:#f7d9df;background:#fff8f9}
+html[data-theme="cream"] .pet-line-lab{font-weight:400;color:#c7536f}
+html[data-theme="bear"] .pet-opt-main{border-color:#edd6b0;border-radius:18px}
+html[data-theme="bear"] .pet-opt-main b{font-weight:400}
+html[data-theme="bear"] .pet-lines{border-color:#edd6b0;background:#fdf6e6}
+html[data-theme="bear"] .pet-line-lab{font-weight:400;color:#96591b}
+html[data-theme="bear"] .pet-lines textarea{border-color:#edd6b0;background:#fffdf8}
+
+/* 上传裁剪弹窗 */
+.pet-up-mask{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(40,28,14,.50);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);opacity:0;visibility:hidden;transition:opacity .18s ease,visibility .18s ease}
+.pet-up-mask.on{opacity:1;visibility:visible}
+.pet-up{width:min(700px,100%);max-height:calc(100vh - 32px);overflow:auto;background:var(--surface);border:1.5px solid var(--line);border-radius:24px;box-shadow:0 26px 70px rgba(50,32,12,.34);padding:18px 18px 16px;transform:translateY(10px) scale(.98);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.pet-up-mask.on .pet-up{transform:none}
+.pet-up-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
+.pet-up-head b{display:block;font-size:15px;color:var(--ink)}
+.pet-up-head small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.pet-up-head .icon-btn{margin-left:auto;flex:none}
+.pet-up-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.pet-up-preview{border-radius:20px;border:1.5px solid var(--line);padding:10px;display:grid;place-items:center;background:conic-gradient(#efe9dc 25%,#fffdf8 0 50%,#efe9dc 0 75%,#fffdf8 0) 0 0/22px 22px;overflow:hidden}
+.pet-up-preview canvas{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:1/1;border-radius:12px;touch-action:none}
+.pet-up-preview canvas.framed{border-radius:18px;box-shadow:0 8px 18px rgba(60,40,20,.22);cursor:grab}
+.pet-up-preview canvas.framed.dragging{cursor:grabbing}
+.pet-up-side{display:flex;flex-direction:column;gap:10px;min-width:0}
+.pet-up-lab{font-size:12px;font-weight:700;color:var(--ink)}
+.pet-up-modes{display:flex;width:100%}
+.pet-up-modes button{flex:1;min-height:32px;font-size:12px}
+.pet-up-zoom{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.pet-up-zoom input[type=range]{flex:1;min-width:0;accent-color:var(--accent)}
+.pet-up-zoom span{min-width:42px;text-align:right;font-variant-numeric:tabular-nums}
+.pet-up-slot{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.pet-up-slot select{flex:1;min-width:0}
+.pet-up-hint{font-size:11.5px;line-height:1.7;color:var(--muted);background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:8px 10px}
+.pet-up-foot{display:flex;justify-content:flex-end;gap:8px;margin-top:14px;flex-wrap:wrap}
+html[data-theme="cream"] .pet-up{border-radius:26px;border-color:#f7d9df;box-shadow:0 26px 70px rgba(120,60,80,.28)}
+html[data-theme="cream"] .pet-up-hint{background:#fff8f9;border-color:#f7d9df}
+html[data-theme="cream"] .pet-up-preview{border-color:#f7d9df;background:conic-gradient(#fbe6ea 25%,#fffdfb 0 50%,#fbe6ea 0 75%,#fffdfb 0) 0 0/22px 22px}
+html[data-theme="bear"] .pet-up{border-radius:26px;border-color:#edd6b0;box-shadow:0 26px 70px rgba(80,50,20,.32)}
+html[data-theme="bear"] .pet-up-hint{background:#fdf6e6;border-color:#edd6b0}
+html[data-theme="bear"] .pet-up-preview{border-color:#edd6b0;background:conic-gradient(#f4e6cb 25%,#fffdf7 0 50%,#f4e6cb 0 75%,#fffdf7 0) 0 0/22px 22px}
+@media(max-width:720px){
+  .theme-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pet-up-body{grid-template-columns:1fr;gap:12px}
+  .pet-up-preview canvas{max-width:220px}
+  .pet-up{padding:16px 14px 14px;border-radius:20px}
+  .pet-pick{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  .pet-opt-main,.pet-up,.pet-up-mask{transition:none}
+}
 </style>
 <script>
-try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&__t.settings&&(__t.settings.theme==="dark"||__t.settings.theme==="cream"))document.documentElement.setAttribute("data-theme",__t.settings.theme);}catch(e){}
+try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&__t.settings&&(__t.settings.theme==="dark"||__t.settings.theme==="cream"||__t.settings.theme==="bear"))document.documentElement.setAttribute("data-theme",__t.settings.theme);}catch(e){}
 </script>
 </head>
 <body>
@@ -1104,6 +1487,7 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
         <button class="tp-item" type="button" data-tp="light"><span class="tp-sw sw-light"></span><span class="tp-tx"><b>经典米白</b><small>米白纸感 · 衬线日语</small></span><span class="tp-ck">✓</span></button>
         <button class="tp-item" type="button" data-tp="dark"><span class="tp-sw sw-dark"></span><span class="tp-tx"><b>经典深色</b><small>夜间护眼 · 低亮度</small></span><span class="tp-ck">✓</span></button>
         <button class="tp-item" type="button" data-tp="cream"><span class="tp-sw sw-cream"></span><span class="tp-tx"><b>奶油粉少女</b><small>奶油底 · 玫瑰粉 · 圆体</small></span><span class="tp-ck">✓</span></button>
+        <button class="tp-item" type="button" data-tp="bear"><span class="tp-sw sw-bear"></span><span class="tp-tx"><b>轻松熊</b><small>焦糖棕 · 四叶草 · 圆体</small></span><span class="tp-ck">✓</span></button>
         <div class="tp-sep"></div>
         <button class="tp-item tp-go" type="button" data-tp-go="1">壁纸与外观设置 →</button>
       </div>
@@ -1309,6 +1693,10 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
                 <span class="tcard-pv pv-cream"></span>
                 <span class="tcard-tx"><b>奶油粉少女</b><small>奶油底 · 玫瑰粉 · 圆体</small></span>
               </button>
+              <button class="tcard" type="button" data-theme="bear">
+                <span class="tcard-pv pv-bear"></span>
+                <span class="tcard-tx"><b>轻松熊</b><small>焦糖棕 · 四叶草</small></span>
+              </button>
             </div>
           </div>
           <div class="ap-block">
@@ -1345,7 +1733,7 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
             <div class="hint" style="margin-top:4px">主题和壁纸的不透明度 / 模糊 / 遮罩 / 显示方式会随进度备份一起保存；上传的壁纸图片只存在本机浏览器（IndexedDB），不会写进备份 JSON，换设备后需要重新上传。</div>
           </div>
           <div class="ap-block" id="petBlock">
-            <div class="ap-title">学习陪伴小宠物 <small>右下角陪你学习的小人；大小在这里调，位置直接按住小人拖走即可</small></div>
+            <div class="ap-title">学习陪伴小宠物 <small>右下角陪你学习的小家伙；可以换形象、上传自己的图片、写台词、调大小，位置按住拖走即可</small></div>
             <div class="ap-rows">
               <div class="set-row">
                 <div class="set-info"><b>小宠物大小</b><span>50% – 200%，拖动滑块立刻生效并记在本机；嫌挡屏幕就调小一点。</span></div>
@@ -1356,7 +1744,33 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
                 <div class="set-ctl"><button class="btn sm ghost" id="petSizeReset" type="button">恢复 100%</button></div>
               </div>
             </div>
-            <div class="hint" style="margin-top:4px">小宠物的大小和位置只记在这台浏览器里，不会写进进度备份 JSON；换设备后会回到默认的 100% 和右下角。</div>
+            <div class="ap-title" style="margin-top:12px">宠物形象 <small>内置形象，或上传自己的图片（只保存在这台设备）</small></div>
+            <div class="pet-pick" id="petPick" role="group" aria-label="选择小宠物形象"></div>
+            <div class="pet-look-acts">
+              <button class="btn sm ghost" id="petUploadBtn" type="button">＋ 上传自定义图片</button>
+              <button class="btn sm ghost" id="petLookReset" type="button">用回默认小人</button>
+              <input type="file" id="petFile" accept="image/jpeg,image/png,image/webp" hidden>
+            </div>
+            <div class="hint pet-look-hint" id="petLookHint"></div>
+            <details class="pet-lines" id="petLines">
+              <summary><b>自定义宠物台词</b><small>给四类气泡加自己的话，留空则只用内置日/韩台词</small></summary>
+              <div class="pet-lines-body">
+                <div class="hint">每行一句，最多 12 句，每句最长 80 字；中文、日语、韩语都可以。保存后会混在内置台词里随机出现。</div>
+                <label class="pet-line-lab" for="petLineCheer">응원해줘 · 暖心打气</label>
+                <textarea id="petLineCheer" rows="2" placeholder="例：今天也辛苦啦，摸摸头"></textarea>
+                <label class="pet-line-lab" for="petLineTired">너무 힘들어 · 温柔安抚</label>
+                <textarea id="petLineTired" rows="2" placeholder="例：累了就歇一会儿，我在这儿陪你"></textarea>
+                <label class="pet-line-lab" for="petLinePlay">그냥 놀고 싶어 · 想玩一会儿</label>
+                <textarea id="petLinePlay" rows="2" placeholder="例：玩一会儿也没关系，回来就好"></textarea>
+                <label class="pet-line-lab" for="petLineFight">더 힘내자 · 提神打气</label>
+                <textarea id="petLineFight" rows="2" placeholder="例：再背五个，我们就收工！"></textarea>
+                <div class="pet-lines-acts">
+                  <button class="btn sm primary" id="petLinesSave" type="button">保存台词</button>
+                  <button class="btn sm ghost" id="petLinesReset" type="button">清空自定义</button>
+                </div>
+              </div>
+            </details>
+            <div class="hint" style="margin-top:8px">小宠物的大小、位置、形象和台词只记在这台浏览器里，不会写进进度备份 JSON；换设备后会回到默认的 100% 和右下角（自定义图片存在本机 IndexedDB，换设备需重新上传）。</div>
           </div>
         </div>
 
@@ -1416,7 +1830,7 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
             <div class="set-ctl"><label class="switch"><input type="checkbox" id="autoSpeak"><i></i></label></div>
           </div>
           <div class="set-row">
-            <div class="set-info"><b>深色模式</b><span>打开即切到「经典深色」，关闭回到「经典米白」；想用奶油粉少女，请在上方「主题与壁纸」里选。</span></div>
+            <div class="set-info"><b>深色模式</b><span>打开即切到「经典深色」，关闭回到「经典米白」；想用奶油粉少女或轻松熊，请在上方「主题与壁纸」里选。</span></div>
             <div class="set-ctl"><label class="switch"><input type="checkbox" id="darkToggle"><i></i></label></div>
           </div>
         </div>
@@ -1459,6 +1873,40 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
       </div>
     </section>
   </main>
+</div>
+
+<!-- ========== v10: 上传自定义宠物（裁剪预览弹窗） ========== -->
+<div class="pet-up-mask" id="petUpMask" aria-hidden="true">
+  <div class="pet-up" role="dialog" aria-modal="true" aria-labelledby="petUpTitle">
+    <div class="pet-up-head">
+      <div><b id="petUpTitle">上传你的小宠物</b><small>图片只保存在这台设备上，不会写进进度备份</small></div>
+      <button class="icon-btn" type="button" id="petUpClose" aria-label="关闭">✕</button>
+    </div>
+    <div class="pet-up-body">
+      <div class="pet-up-preview"><canvas id="petUpCanvas" width="512" height="512" aria-label="宠物预览"></canvas></div>
+      <div class="pet-up-side">
+        <div class="pet-up-lab">处理方式</div>
+        <div class="seg pet-up-modes" id="petUpMode" role="group" aria-label="处理方式">
+          <button type="button" data-mode="cutout" class="on">自动抠图</button>
+          <button type="button" data-mode="frame">相框模式</button>
+        </div>
+        <div class="pet-up-zoom" id="petUpZoomRow">
+          <label for="petUpZoom">缩放</label>
+          <input type="range" id="petUpZoom" min="100" max="260" step="5" value="100" aria-label="缩放">
+          <span id="petUpZoomVal">100%</span>
+        </div>
+        <div class="pet-up-slot" id="petUpSlotRow">
+          <label for="petUpSlot">保存到</label>
+          <select id="petUpSlot" class="set-select" aria-label="保存到哪个槽位"></select>
+        </div>
+        <div class="pet-up-hint" id="petUpHint"></div>
+      </div>
+    </div>
+    <div class="pet-up-foot">
+      <button class="btn sm ghost" type="button" id="petUpCancel">取消</button>
+      <button class="btn sm primary" type="button" id="petUpSave">保存并使用</button>
+    </div>
+  </div>
 </div>
 
 <!-- ========== 学习陪伴小宠物：默认右下角，可拖动到页面任意位置 ========== -->
@@ -24138,7 +24586,7 @@ function normalize(raw){
   if(["random","sequential"].indexOf(s.settings.order)<0)s.settings.order="random";
   if(["N2first","all","N2","N3","N4"].indexOf(s.settings.newScope)<0)s.settings.newScope="N2first";
   s.settings.autoPronounce=!!s.settings.autoPronounce;
-  if(["light","dark","cream"].indexOf(s.settings.theme)<0)s.settings.theme="light";
+  if(["light","dark","cream","bear"].indexOf(s.settings.theme)<0)s.settings.theme="light";
   /* v7 外观：主题 + 壁纸参数（壁纸图片本身不进 state，只存本机 IndexedDB） */
   var _ap=(raw.settings&&raw.settings.appearance&&typeof raw.settings.appearance==="object")?raw.settings.appearance:{};
   var _w=(_ap.wall&&typeof _ap.wall==="object")?_ap.wall:{};
@@ -24338,20 +24786,22 @@ function adoptState(n,skipCommit){
   if(!skipCommit)commit();
 }
 
-/* ========== theme (v7: 经典米白 / 经典深色 / 奶油粉少女) ========== */
+/* ========== theme (v7: 经典米白 / 经典深色 / 奶油粉少女；v10 新增 轻松熊) ========== */
 var THEMES={
   light:{name:"经典米白",desc:"米白纸感 · 衬线日语"},
   dark:{name:"经典深色",desc:"夜间护眼 · 低亮度"},
-  cream:{name:"奶油粉少女",desc:"奶油底 · 玫瑰粉 · 圆体"}
+  cream:{name:"奶油粉少女",desc:"奶油底 · 玫瑰粉 · 圆体"},
+  bear:{name:"轻松熊",desc:"焦糖棕 · 四叶草 · 圆体"}
 };
-var THEME_ORDER=["light","dark","cream"];
+var THEME_ORDER=["light","dark","cream","bear"];
 var ICON_FLOWER='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c-.9-2.2-.6-4.5 0-6.2.6 1.7.9 4 0 6.2z"/><path d="M14.1 12c2.2-.9 4.5-.6 6.2 0-1.7.6-4 .9-6.2 0z"/><path d="M12 14.1c.9 2.2.6 4.5 0 6.2-.6-1.7-.9-4 0-6.2z"/><path d="M9.9 12c-2.2.9-4.5.6-6.2 0 1.7-.6 4-.9 6.2 0z"/></svg>';
+var ICON_CLOVER='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.5C9.6 9.4 6.5 7.6 6.9 5.1 7.2 3.3 10.2 3.1 12 5.5 13.8 3.1 16.8 3.3 17.1 5.1 17.5 7.6 14.4 9.4 12 11.5Z"/><path d="M12 11.5C9.6 9.4 6.5 7.6 6.9 5.1 7.2 3.3 10.2 3.1 12 5.5 13.8 3.1 16.8 3.3 17.1 5.1 17.5 7.6 14.4 9.4 12 11.5Z" transform="rotate(90 12 12)"/><path d="M12 11.5C9.6 9.4 6.5 7.6 6.9 5.1 7.2 3.3 10.2 3.1 12 5.5 13.8 3.1 16.8 3.3 17.1 5.1 17.5 7.6 14.4 9.4 12 11.5Z" transform="rotate(180 12 12)"/><path d="M12 11.5C9.6 9.4 6.5 7.6 6.9 5.1 7.2 3.3 10.2 3.1 12 5.5 13.8 3.1 16.8 3.3 17.1 5.1 17.5 7.6 14.4 9.4 12 11.5Z" transform="rotate(270 12 12)"/><path d="M12 12.8c.4 3.4-.2 6.2-2.6 8.2"/></svg>';
 function curTheme(){var t=state.settings&&state.settings.theme;return THEMES[t]?t:"light"}
 function applyTheme(){
   var t=curTheme();
   document.documentElement.setAttribute("data-theme",t);
   var b=$("#themeBtn");
-  if(b){b.innerHTML=t==="dark"?ICON_SUN:(t==="cream"?ICON_FLOWER:ICON_MOON);b.setAttribute("title","主题与壁纸 · 当前："+THEMES[t].name);b.setAttribute("aria-label","主题与壁纸");}
+  if(b){b.innerHTML=t==="dark"?ICON_SUN:(t==="cream"?ICON_FLOWER:(t==="bear"?ICON_CLOVER:ICON_MOON));b.setAttribute("title","主题与壁纸 · 当前："+THEMES[t].name);b.setAttribute("aria-label","主题与壁纸");}
   var c=$("#darkToggle");if(c)c.checked=(t==="dark");
   $$("#themeCards .tcard").forEach(function(el){el.classList.toggle("on",el.getAttribute("data-theme")===t)});
   $$("#themePop [data-tp]").forEach(function(el){el.classList.toggle("on",el.getAttribute("data-tp")===t)});
@@ -24360,9 +24810,9 @@ function setTheme(t,quiet){
   if(!THEMES[t])t="light";
   state.settings.theme=t;
   applyTheme();applyWallpaper();commit();
-  if(!quiet)toast(t==="dark"?"已切换到经典深色":(t==="cream"?"已切换到奶油粉少女主题":"已切换到经典米白"));
+  if(!quiet)toast(({dark:"已切换到经典深色",cream:"已切换到奶油粉少女主题",bear:"已切换到轻松熊主题"})[t]||"已切换到经典米白");
 }
-function toggleTheme(){var t=curTheme();setTheme(t==="light"?"dark":t==="dark"?"cream":"light")}
+function toggleTheme(){var t=curTheme();setTheme(t==="light"?"dark":t==="dark"?"cream":t==="cream"?"bear":"light")}
 function toggleThemePop(force){
   var p=$("#themePop");if(!p)return;
   var on=(force==null)?!p.classList.contains("on"):!!force;
@@ -25491,7 +25941,7 @@ function openWordForm(opts){
     var s2=t.closest("[data-speak2]");
     if(s2){speak(s2.getAttribute("data-speak2"));return}
   },true);
-  try{window.__jpdbg={deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
+  try{window.__jpdbg={toast:toast,deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
 })();
 
 /* ========== speech ========== */
@@ -25807,8 +26257,8 @@ function openHelp(){
       '<li><b>查词页（离线词典）</b>：顶部「查词」页内置约 2.2 万条常用词离线词典（中文释义 + 例句翻译 + 韩语释义），原形、读音、变形都能查（如 走った → 走る、高くて → 高い、曖昧な → 曖昧）。查到的词一键加入生词；查不到可以「＋ 新建生词」手动填（单词、读音、中文释义、例句为必填，保存后一样进新词队列、一样有歌词记忆）。</li>'+
       '<li><b>循环设置</b>：「设置」里可调每日复习上限、新词穿插比例、当天随机再出现开关、每日随机回顾个数；学习页标题只显示「还剩 N 张 · 今日已答 M 次」，不再分轮次。</li>'+
       '<li><b>侧栏数字可以点</b>：「今日作答 / 待复习 / 已掌握 / 连续打卡」四个方块点开都有明细列表；列表里的单词再点一下直接打开词条详情。</li>'+
-      '<li><b>主题与壁纸</b>：右上角的月亮 / 小花按钮会打开主题面板，可在「经典米白 / 经典深色 / 奶油粉少女」之间切换；奶油粉少女主题会把整页配色、按钮、选框、开关、学习卡和字体（圆体）都换成奶油少女风格。「设置 → 主题与壁纸」里可以单独设置壁纸：内置蕾丝餐盘 / 奶油波点 / 粉格纹 / 樱花渐变 / 薄荷奶油，也可以上传自己的图片，并调节不透明度、模糊、柔化遮罩、显示方式（铺满 / 完整 / 平铺）和显示范围（全站 / 仅首页 / 首页+学习页）。主题和壁纸参数随进度一起保存；上传的图片只保存在本机浏览器。</li>'+
-      '<li><b>陪伴小宠物</b>：右下角的小家伙会陪着你学习。鼠标移上去会弹出四个心情选项（응원해줘 / 너무 힘들어 / 그냥 놀고 싶어 / 더 힘내자），点一句就会冒出随机的日语 / 韩语打气短句和韩文字符小表情，几秒后自动淡出；嫌它挡屏幕的话，可以去「设置 → 主题与壁纸 → 学习陪伴小宠物」里拖动滑块调大小（50% – 200%，立即生效）；按住它可以拖到页面任意位置，位置会记住，菜单和气泡会自动换边避开屏幕边缘。</li>'+
+      '<li><b>主题与壁纸</b>：右上角的月亮 / 小花按钮会打开主题面板，可在「经典米白 / 经典深色 / 奶油粉少女 / 轻松熊」之间切换（点右上角按钮还能按顺序轮换）；奶油粉少女和轻松熊主题会把整页配色、按钮、选框、开关、学习卡和字体（圆体）都换成对应的可爱风格，轻松熊主题是焦糖棕 + 四叶草绿，背景和卡片上有四叶草小装饰。「设置 → 主题与壁纸」里可以单独设置壁纸：内置蕾丝餐盘 / 奶油波点 / 粉格纹 / 樱花渐变 / 薄荷奶油，也可以上传自己的图片，并调节不透明度、模糊、柔化遮罩、显示方式（铺满 / 完整 / 平铺）和显示范围（全站 / 仅首页 / 首页+学习页）。主题和壁纸参数随进度一起保存；上传的图片只保存在本机浏览器。</li>'+
+      '<li><b>陪伴小宠物</b>：右下角的小家伙会陪着你学习。鼠标移上去会弹出四个心情选项（응원해줘 / 너무 힘들어 / 그냥 놀고 싶어 / 더 힘내자），点一句就会冒出随机的日语 / 韩语打气短句和韩文字符小表情，几秒后自动淡出；嫌它挡屏幕的话，可以去「设置 → 主题与壁纸 → 学习陪伴小宠物」里拖动滑块调大小（50% – 200%，立即生效）；按住它可以拖到页面任意位置，位置会记住，菜单和气泡会自动换边避开屏幕边缘。在「设置 → 主题与壁纸 → 学习陪伴小宠物」里还能换内置形象（轻松熊 / 吉伊），或上传自己的图片当宠物：默认「自动抠图」会尽量去掉纯色或深色背景，背景太复杂就用「相框模式」裁成圆角小卡片，最多保存 3 只；也能给四类气泡各写几句自己的台词（每行一句）。自定义图片和台词只保存在本机浏览器。</li>'+
       '<li><b>专注模式</b>：学习页右上角点「专注」或按 <kbd>F</kbd>，会隐藏顶部导航、侧栏、底部标签和小宠物，只留卡片和三个评分按钮；按 <kbd>Esc</kbd> 或右上角「退出专注」返回。</li>'+
        '<li><b>自动保存</b>：每次自评后立刻写入当前浏览器的 localStorage 和 IndexedDB。在线版不会自动同步到其他设备，建议定期下载备份 JSON；也可以在「设置 → 绑定进度文件」中自动写入磁盘 JSON。</li>'+
       '<li><b>在线使用</b>：请固定使用同一个网址和浏览器。首次使用或换设备时，在「设置 → 进度保存」中恢复 JSON 备份，即可继续之前的进度。</li>'+
@@ -26524,9 +26974,12 @@ setupPreviewBanner();
 })();
 </script>
 <script>
-/* ========== 学习陪伴小宠物（v8.2）：独立 IIFE，不依赖主程序，也不改动主程序状态 ========== */
+/* ========== 学习陪伴小宠物（v10）：预设 + 自定义上传（自动抠图 / 相框）+ 自定义台词 ========== */
 (function () {
   "use strict";
+
+  /* 气泡 / 提示统一走主程序的 toast（没有就静默） */
+  window.__petToast = function (m) { try { if (window.__jpdbg && typeof window.__jpdbg.toast === "function") window.__jpdbg.toast(m); else if (typeof toast === "function") toast(m); } catch (e) {} };
 
   /* ---------- 1. 文字池：四类情绪 × 日语 / 韩语 各 5 句，全部内置 ---------- */
   var POOLS = {
@@ -26584,9 +27037,26 @@ setupPreviewBanner();
     ]
   };
 
+  /* ---------- 1b. 预设宠物（默认小人 + 内置形象） ---------- */
+  var PRESET_LIST = [
+    { id: "default", name: "默认小人", note: "稻田里的小人", src: "" },
+    { id: "rilakkuma", name: "轻松熊", note: "四叶草 · 配套主题", src: "data:image/webp;base64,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" },
+    { id: "chiikawa", name: "吉伊", note: "软乎乎的小白团", src: "data:image/webp;base64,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" }
+  ];
+
   /* ---------- 2. DOM 与常量 ---------- */
   var POS_KEY = "n2_pet_pos_v1";
   var SIZE_KEY = "n2_pet_size_v1";
+  var LOOK_KEY = "n2_pet_look_v1";
+  var LINES_KEY = "n2_pet_lines_v1";
+  var DB_NAME = "n2vocab_db_v2", STORE = "kv", SLOT_PREFIX = "pet_custom_";
+  var MAX_SLOTS = 3, MAX_LINES = 12, MAX_LINE_LEN = 80, MAX_FILE = 15 * 1024 * 1024;
+  var MOODS = [
+    { k: "cheer", label: "응원해줘 · 暖心打气" },
+    { k: "tired", label: "너무 힘들어 · 温柔安抚" },
+    { k: "play", label: "그냥 놀고 싶어 · 想玩一会儿" },
+    { k: "fight", label: "더 힘내자 · 提神打气" }
+  ];
   var GAP = 14;         /* 菜单 / 气泡与角色之间的间距 */
   var EDGE = 10;        /* 与视口边缘保持的最小距离 */
   var BUBBLE_MS = 4300; /* 气泡停留时间，之后慢慢淡出 */
@@ -26605,6 +27075,34 @@ setupPreviewBanner();
   var sizeVal = document.getElementById("petSizeVal");
   var sizeReset = document.getElementById("petSizeReset");
 
+  var petPick = document.getElementById("petPick");
+  var petFile = document.getElementById("petFile");
+  var petUploadBtn = document.getElementById("petUploadBtn");
+  var petLookReset = document.getElementById("petLookReset");
+  var petLookHint = document.getElementById("petLookHint");
+  var linesBox = document.getElementById("petLines");
+  var lineInputs = {
+    cheer: document.getElementById("petLineCheer"),
+    tired: document.getElementById("petLineTired"),
+    play: document.getElementById("petLinePlay"),
+    fight: document.getElementById("petLineFight")
+  };
+  var linesSave = document.getElementById("petLinesSave");
+  var linesReset = document.getElementById("petLinesReset");
+
+  var upMask = document.getElementById("petUpMask");
+  var upCanvas = document.getElementById("petUpCanvas");
+  var upClose = document.getElementById("petUpClose");
+  var upMode = document.getElementById("petUpMode");
+  var upZoom = document.getElementById("petUpZoom");
+  var upZoomVal = document.getElementById("petUpZoomVal");
+  var upZoomRow = document.getElementById("petUpZoomRow");
+  var upSlot = document.getElementById("petUpSlot");
+  var upSlotRow = document.getElementById("petUpSlotRow");
+  var upHint = document.getElementById("petUpHint");
+  var upCancel = document.getElementById("petUpCancel");
+  var upSave = document.getElementById("petUpSave");
+
   var pos = { x: 0, y: 0 };
   var sizeP = 100;      /* 当前设定的大小百分比（50~200） */
   var menuOpen = false;
@@ -26614,6 +27112,14 @@ setupPreviewBanner();
   var tagTimer = null;
   var pinned = false;   /* 用户手动拖过并保存了位置 */
 
+  var defaultSrc = petImg.getAttribute("src") || "";
+  PRESET_LIST[0].src = defaultSrc;
+
+  var look = { kind: "preset", id: "default" };  /* 当前形象 */
+  var rawLook = null;                             /* 上次保存的形象（自定义槽位要等 IndexedDB 读完再解析） */
+  var slots = [null, null, null];                 /* 3 个自定义槽位（来自 IndexedDB） */
+  var customLines = { cheer: [], tired: [], play: [], fight: [] };
+
   function vw() { return window.innerWidth || document.documentElement.clientWidth; }
   function vh() { return window.innerHeight || document.documentElement.clientHeight; }
   function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
@@ -26621,6 +27127,58 @@ setupPreviewBanner();
   function petRect() {
     var r = pet.getBoundingClientRect();
     return { left: r.left, top: r.top, right: r.right, bottom: r.bottom, width: r.width, height: r.height };
+  }
+  function escHtml(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  /* ---------- 2b. IndexedDB：复用主程序的 n2vocab_db_v2 / kv ---------- */
+  var dbp = null;
+  function openDB() {
+    return new Promise(function (res, rej) {
+      if (!window.indexedDB) { rej(new Error("no indexedDB")); return; }
+      if (dbp) { res(dbp); return; }
+      var r = indexedDB.open(DB_NAME, 1);
+      r.onupgradeneeded = function () {
+        var db = r.result;
+        if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE);
+        if (!db.objectStoreNames.contains("handles")) db.createObjectStore("handles");
+      };
+      r.onsuccess = function () { dbp = r.result; res(dbp); };
+      r.onerror = function () { rej(r.error || new Error("idb error")); };
+    });
+  }
+  function idbGet(key) {
+    return openDB().then(function (db) {
+      return new Promise(function (res, rej) {
+        var rq = db.transaction(STORE, "readonly").objectStore(STORE).get(key);
+        rq.onsuccess = function () { res(rq.result); };
+        rq.onerror = function () { rej(rq.error); };
+      });
+    });
+  }
+  function idbSet(key, val) {
+    return openDB().then(function (db) {
+      return new Promise(function (res, rej) {
+        var tx = db.transaction(STORE, "readwrite");
+        tx.objectStore(STORE).put(val, key);
+        tx.oncomplete = function () { res(true); };
+        tx.onerror = function () { rej(tx.error); };
+        tx.onabort = function () { rej(tx.error || new Error("aborted")); };
+      });
+    });
+  }
+  function idbDel(key) {
+    return openDB().then(function (db) {
+      return new Promise(function (res, rej) {
+        var tx = db.transaction(STORE, "readwrite");
+        tx.objectStore(STORE).delete(key);
+        tx.oncomplete = function () { res(true); };
+        tx.onerror = function () { rej(tx.error); };
+      });
+    });
   }
 
   /* ---------- 3. 位置：默认右下角（手机端让开底部导航），可拖动，位置记在本机 ---------- */
@@ -26705,7 +27263,7 @@ setupPreviewBanner();
     syncSizeUI();
     return w;
   }
-  function setWidth(w) { return setPct(w / baseW() * 100); } /* 调试 / 测试用：按像素宽度设置 */
+  function setWidth(w) { return setPct(w / baseW() * 100); } /* 调试 / 测试用：按像素设置 */
   function saveSize() {
     try { localStorage.setItem(SIZE_KEY, JSON.stringify({ p: sizeP })); } catch (e) {}
   }
@@ -26732,6 +27290,559 @@ setupPreviewBanner();
   if (sizeReset) {
     sizeReset.addEventListener("click", function () { onSizeUI(100); });
   }
+
+  /* ---------- 3c. 宠物形象：预设 / 自定义槽位 / 切换 ---------- */
+  function presetById(id) {
+    for (var i = 0; i < PRESET_LIST.length; i++) if (PRESET_LIST[i].id === id) return PRESET_LIST[i];
+    return null;
+  }
+  function validSlot(v) {
+    return !!(v && typeof v === "object" && typeof v.data === "string" && v.data.indexOf("data:image/") === 0);
+  }
+  function resolveLook(l) {
+    if (!l || typeof l !== "object") return { kind: "preset", id: "default" };
+    if (l.kind === "preset" && presetById(l.id)) return { kind: "preset", id: l.id };
+    if (l.kind === "custom") {
+      var i = l.slot | 0;
+      if (i >= 0 && i < MAX_SLOTS && validSlot(slots[i])) return { kind: "custom", slot: i };
+    }
+    return { kind: "preset", id: "default" };
+  }
+  function loadLook() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(LOOK_KEY) || "null");
+      if (raw && (raw.kind === "preset" || raw.kind === "custom")) rawLook = raw;
+    } catch (e) {}
+    look = resolveLook(rawLook);
+  }
+  function saveLook() {
+    try { localStorage.setItem(LOOK_KEY, JSON.stringify(look)); } catch (e) {}
+  }
+  function srcOfLook(l) {
+    if (l.kind === "custom") return validSlot(slots[l.slot]) ? slots[l.slot].data : PRESET_LIST[0].src;
+    var p = presetById(l.id) || PRESET_LIST[0];
+    return p.src || PRESET_LIST[0].src;
+  }
+  function isFramedLook(l) {
+    return l.kind === "custom" && validSlot(slots[l.slot]) && slots[l.slot].mode === "frame";
+  }
+  function lookName(l) {
+    if (l.kind === "custom") {
+      var s = slots[l.slot];
+      return s ? (s.name || ("自定义 " + (l.slot + 1))) + "（" + (s.mode === "frame" ? "相框" : "自动抠图") + "）" : "自定义";
+    }
+    var p = presetById(l.id) || PRESET_LIST[0];
+    return p.name;
+  }
+  /* 切换形象：保持底边中点锚点（用户拖过位置时）或回到右下角 */
+  function applyLook(l, opts) {
+    opts = opts || {};
+    l = resolveLook(l);
+    var src = srcOfLook(l);
+    if (!src) return Promise.resolve(false);
+    var framed = isFramedLook(l);
+    var before = petRect();
+    var anchor = pinned ? { cx: before.left + before.width / 2, bottom: before.bottom } : null;
+    look = l;
+    if (!opts.noSave) { rawLook = l; saveLook(); }
+    pet.classList.toggle("framed", !!framed);
+    pet.setAttribute("data-pet-kind", l.kind);
+    if (petImg.getAttribute("src") !== src) petImg.setAttribute("src", src);
+    applyP(sizeP, anchor);
+    var settle = function () {
+      applyP(sizeP, null);
+      if (anchor) setPos(anchor.cx - pet.offsetWidth / 2, anchor.bottom - pet.offsetHeight);
+      else { var d = defaultPos(); setPos(d.x, d.y); }
+      if (menuOpen) positionMenu();
+      if (bubble.classList.contains("show")) positionBubble();
+      renderPetPick();
+      return true;
+    };
+    if (petImg.decode) return petImg.decode().then(settle).catch(settle);
+    return new Promise(function (res) { setTimeout(function () { res(settle()); }, 40); });
+  }
+  function renderPetPick() {
+    if (!petPick) return;
+    var html = "";
+    PRESET_LIST.forEach(function (p) {
+      var on = look.kind === "preset" && look.id === p.id;
+      html += '<div class="pet-opt' + (on ? " on" : "") + '">' +
+        '<button class="pet-opt-main" type="button" data-pet-kind="preset" data-pet-id="' + p.id + '" aria-pressed="' + on + '">' +
+        '<span class="pet-thumb"><img src="' + p.src + '" alt="" draggable="false"></span>' +
+        '<b>' + escHtml(p.name) + '</b><small>' + escHtml(p.note) + '</small></button></div>';
+    });
+    for (var i = 0; i < MAX_SLOTS; i++) {
+      var s = slots[i];
+      if (!validSlot(s)) continue;
+      var onC = look.kind === "custom" && look.slot === i;
+      html += '<div class="pet-opt' + (onC ? " on" : "") + '">' +
+        '<button class="pet-opt-main" type="button" data-pet-kind="custom" data-pet-slot="' + i + '" aria-pressed="' + onC + '">' +
+        '<span class="pet-thumb"><img src="' + s.data + '" alt="" draggable="false"></span>' +
+        '<b>' + escHtml(s.name || ("自定义 " + (i + 1))) + '</b><small>' + (s.mode === "frame" ? "相框模式" : "自动抠图") + '</small></button>' +
+        '<button class="pet-opt-del" type="button" data-pet-del="' + i + '" aria-label="删除这只自定义宠物" title="删除">×</button></div>';
+    }
+    petPick.innerHTML = html;
+    if (petUploadBtn) {
+      var full = slots.every(function (x) { return validSlot(x); });
+      petUploadBtn.disabled = full;
+      petUploadBtn.title = full ? "3 个自定义槽位已满，先点卡片右上角 × 删除一只再上传" : "";
+      petUploadBtn.textContent = full ? "自定义槽位已满（3/3）" : "＋ 上传自定义图片";
+    }
+    if (petLookHint) {
+      var extra = (look.kind === "preset" && look.id === "rilakkuma") ? " · 上方主题里可切换配套主题「轻松熊」" : "";
+      petLookHint.textContent = "当前形象：" + lookName(look) + extra + "。自定义图片只保存在本机（IndexedDB），不会写进进度备份。";
+    }
+  }
+  if (petPick) {
+    petPick.addEventListener("click", function (e) {
+      var t = e.target;
+      var del = t.closest ? t.closest("[data-pet-del]") : null;
+      if (del) {
+        var idx = parseInt(del.getAttribute("data-pet-del"), 10);
+        if (idx >= 0 && idx < MAX_SLOTS && slots[idx]) {
+          slots[idx] = null;
+          idbDel(SLOT_PREFIX + idx).catch(function () {});
+          if (look.kind === "custom" && look.slot === idx) applyLook({ kind: "preset", id: "default" });
+          else renderPetPick();
+          if (window.__petToast) window.__petToast("已删除这只自定义宠物");
+        }
+        return;
+      }
+      var main = t.closest ? t.closest(".pet-opt-main") : null;
+      if (!main) return;
+      var kind = main.getAttribute("data-pet-kind");
+      if (kind === "preset") {
+        var id = main.getAttribute("data-pet-id");
+        applyLook({ kind: "preset", id: id }).then(function () {
+          if (window.__petToast) window.__petToast("已换成「" + (presetById(id) || {}).name + "」");
+        });
+      } else if (kind === "custom") {
+        var slot = parseInt(main.getAttribute("data-pet-slot"), 10);
+        applyLook({ kind: "custom", slot: slot }).then(function () {
+          if (window.__petToast) window.__petToast("已换成「" + lookName(look) + "」");
+        });
+      }
+    });
+  }
+  if (petLookReset) {
+    petLookReset.addEventListener("click", function () {
+      applyLook({ kind: "preset", id: "default" }).then(function () {
+        if (window.__petToast) window.__petToast("已用回默认小人");
+      });
+    });
+  }
+
+  /* ---------- 3d. 自定义台词：四类气泡各追加自己的句子（存本机） ---------- */
+  function detectLang(t) {
+    if (/[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/.test(t)) return "ko";
+    if (/[\u3040-\u30FF]/.test(t)) return "ja";
+    return "zh";
+  }
+  function cleanLineList(arr) {
+    var out = [], seen = {};
+    if (!Array.isArray(arr)) return out;
+    for (var i = 0; i < arr.length && out.length < MAX_LINES; i++) {
+      var t = String(arr[i] == null ? "" : arr[i]).replace(/\s+/g, " ").trim().slice(0, MAX_LINE_LEN);
+      if (!t || seen[t]) continue;
+      seen[t] = 1; out.push(t);
+    }
+    return out;
+  }
+  function loadLines() {
+    var raw = null;
+    try { raw = JSON.parse(localStorage.getItem(LINES_KEY) || "null"); } catch (e) {}
+    var out = { cheer: [], tired: [], play: [], fight: [] };
+    if (raw && typeof raw === "object") {
+      MOODS.forEach(function (m) { out[m.k] = cleanLineList(raw[m.k]); });
+    }
+    customLines = out;
+    syncLinesUI();
+  }
+  function saveLines(obj, quiet) {
+    var out = { cheer: [], tired: [], play: [], fight: [] };
+    MOODS.forEach(function (m) { out[m.k] = cleanLineList(obj ? obj[m.k] : []); });
+    customLines = out;
+    try { localStorage.setItem(LINES_KEY, JSON.stringify(out)); } catch (e) {}
+    syncLinesUI();
+    if (!quiet && window.__petToast) {
+      var n = out.cheer.length + out.tired.length + out.play.length + out.fight.length;
+      window.__petToast(n ? ("台词已保存：自定义 " + n + " 句，会混在内置台词里随机出现") : "已清空自定义台词，只用内置台词");
+    }
+  }
+  function syncLinesUI() {
+    MOODS.forEach(function (m) {
+      var el = lineInputs[m.k];
+      if (el) el.value = (customLines[m.k] || []).join("\n");
+    });
+    if (linesBox) {
+      var n = MOODS.reduce(function (s, m) { return s + (customLines[m.k] || []).length; }, 0);
+      var sm = linesBox.querySelector("summary small");
+      if (sm) sm.textContent = n ? ("已自定义 " + n + " 句 · 点开修改") : "给四类气泡加自己的话，留空则只用内置日/韩台词";
+    }
+  }
+  function linePool(mood) {
+    var base = POOLS[mood] || [];
+    var extra = (customLines[mood] || []).map(function (t) { return { t: t, e: "", lang: detectLang(t) }; });
+    return extra.length ? base.concat(extra) : base;
+  }
+  if (linesSave) {
+    linesSave.addEventListener("click", function () {
+      var obj = {};
+      MOODS.forEach(function (m) {
+        var el = lineInputs[m.k];
+        obj[m.k] = el ? el.value.split(/\r?\n/) : [];
+      });
+      saveLines(obj);
+    });
+  }
+  if (linesReset) {
+    linesReset.addEventListener("click", function () {
+      MOODS.forEach(function (m) { if (lineInputs[m.k]) lineInputs[m.k].value = ""; });
+      saveLines(null);
+    });
+  }
+
+  /* ---------- 3e. 自定义图片上传：自动抠图 / 相框 + 裁剪 ---------- */
+  function loadImageFromDataURL(dataUrl) {
+    return new Promise(function (res, rej) {
+      var im = new Image();
+      im.onload = function () { res(im); };
+      im.onerror = function () { rej(new Error("decode error")); };
+      im.src = dataUrl;
+    });
+  }
+  function encodeCanvas(cv) {
+    var u = "";
+    try { u = cv.toDataURL("image/webp", 0.92); } catch (e) {}
+    if (!u || u.indexOf("data:image/webp") !== 0) {
+      try { u = cv.toDataURL("image/png"); } catch (e2) {}
+    }
+    return u;
+  }
+  /* 自动抠图：从四边泛洪去掉近似纯色背景，去掉孤立小噪点（星星等），边缘羽化，裁到内容外接框 */
+  function cutoutImage(img) {
+    var MAX = 1024;
+    var iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+    if (!iw || !ih) return { ok: false, canvas: null, reason: "size" };
+    var sc = Math.min(1, MAX / Math.max(iw, ih));
+    var w = Math.max(1, Math.round(iw * sc)), h = Math.max(1, Math.round(ih * sc));
+    var cv = document.createElement("canvas"); cv.width = w; cv.height = h;
+    var cx = cv.getContext("2d", { willReadFrequently: true });
+    cx.drawImage(img, 0, 0, w, h);
+    var id;
+    try { id = cx.getImageData(0, 0, w, h); } catch (e) { return { ok: false, canvas: null, reason: "tainted" }; }
+    var d = id.data, N = w * h;
+
+    /* 1) 参考背景色 = 四边采样像素的中位数 */
+    var rs = [], gs = [], bs = [];
+    function sample(x, y) { var k = (y * w + x) * 4; rs.push(d[k]); gs.push(d[k + 1]); bs.push(d[k + 2]); }
+    var stepX = Math.max(1, Math.floor(w / 64)), stepY = Math.max(1, Math.floor(h / 64));
+    for (var x = 0; x < w; x += stepX) { sample(x, 0); sample(x, h - 1); }
+    for (var y = 0; y < h; y += stepY) { sample(0, y); sample(w - 1, y); }
+    function med(a) { a.sort(function (p, q) { return p - q; }); return a[a.length >> 1]; }
+    var refR = med(rs), refG = med(gs), refB = med(bs);
+
+    /* 2) 颜色接近参考背景的像素 = 候选背景 */
+    var tol = 46, tol2 = tol * tol;
+    var cand = new Uint8Array(N);
+    for (var i = 0; i < N; i++) {
+      var k = i * 4, dr = d[k] - refR, dg = d[k + 1] - refG, db = d[k + 2] - refB;
+      if (dr * dr + dg * dg + db * db <= tol2) cand[i] = 1;
+    }
+    /* 3) 从四边泛洪 */
+    var bg = new Uint8Array(N), q = new Int32Array(N), qh = 0, qt = 0;
+    function seed(i) { if (cand[i] && !bg[i]) { bg[i] = 1; q[qt++] = i; } }
+    for (var x2 = 0; x2 < w; x2++) { seed(x2); seed((h - 1) * w + x2); }
+    for (var y2 = 0; y2 < h; y2++) { seed(y2 * w); seed(y2 * w + w - 1); }
+    while (qh < qt) {
+      var p = q[qh++], px = p % w, py = (p - px) / w;
+      if (px > 0) { var n1 = p - 1; if (cand[n1] && !bg[n1]) { bg[n1] = 1; q[qt++] = n1; } }
+      if (px < w - 1) { var n2 = p + 1; if (cand[n2] && !bg[n2]) { bg[n2] = 1; q[qt++] = n2; } }
+      if (py > 0) { var n3 = p - w; if (cand[n3] && !bg[n3]) { bg[n3] = 1; q[qt++] = n3; } }
+      if (py < h - 1) { var n4 = p + w; if (cand[n4] && !bg[n4]) { bg[n4] = 1; q[qt++] = n4; } }
+    }
+    /* 4) 前景连通域：只保留主要部分，去掉孤立小点（星空、噪点） */
+    var lab = new Int32Array(N), comps = [], cur = 0;
+    for (var s = 0; s < N; s++) {
+      if (bg[s] || lab[s]) continue;
+      cur++; var area = 0; qh = 0; qt = 0; q[qt++] = s; lab[s] = cur;
+      while (qh < qt) {
+        var p2 = q[qh++]; area++;
+        var x3 = p2 % w, y3 = (p2 - x3) / w;
+        if (x3 > 0) { var m1 = p2 - 1; if (!bg[m1] && !lab[m1]) { lab[m1] = cur; q[qt++] = m1; } }
+        if (x3 < w - 1) { var m2 = p2 + 1; if (!bg[m2] && !lab[m2]) { lab[m2] = cur; q[qt++] = m2; } }
+        if (y3 > 0) { var m3 = p2 - w; if (!bg[m3] && !lab[m3]) { lab[m3] = cur; q[qt++] = m3; } }
+        if (y3 < h - 1) { var m4 = p2 + w; if (!bg[m4] && !lab[m4]) { lab[m4] = cur; q[qt++] = m4; } }
+      }
+      comps.push(area);
+    }
+    var maxArea = 0;
+    for (var c = 0; c < comps.length; c++) if (comps[c] > maxArea) maxArea = comps[c];
+    var keepComp = new Uint8Array(cur + 1);
+    for (var c2 = 0; c2 < comps.length; c2++) if (comps[c2] >= Math.max(24, maxArea * 0.03)) keepComp[c2 + 1] = 1;
+    var kept = new Uint8Array(N), keptCount = 0, bx0 = w, by0 = h, bx1 = -1, by1 = -1;
+    for (var i3 = 0; i3 < N; i3++) {
+      if (!bg[i3] && keepComp[lab[i3]]) {
+        kept[i3] = 1; keptCount++;
+        var xx = i3 % w, yy = (i3 - xx) / w;
+        if (xx < bx0) bx0 = xx;
+        if (xx > bx1) bx1 = xx;
+        if (yy < by0) by0 = yy;
+        if (yy > by1) by1 = yy;
+      }
+    }
+    if (keptCount < 16 || bx1 < 0) return { ok: false, canvas: null, reason: "empty" };
+    var keepRatio = keptCount / N;
+    var bboxRatio = ((bx1 - bx0 + 1) * (by1 - by0 + 1)) / N;
+    var ok = keepRatio >= 0.04 && keepRatio <= 0.94 && bboxRatio <= 0.96;
+    var reason = ok ? "" : (keepRatio > 0.94 ? "tooMuch" : (keepRatio < 0.04 ? "tooLittle" : "bbox"));
+
+    /* 5) 透明通道：先向内收 1px（去掉白边 / 底色边），再做 3x3 模糊让边缘柔和 */
+    var alpha = new Uint8ClampedArray(N);
+    for (var y4 = 1; y4 < h - 1; y4++) {
+      for (var x4 = 1; x4 < w - 1; x4++) {
+        var i4 = y4 * w + x4;
+        if (kept[i4] && kept[i4 - 1] && kept[i4 + 1] && kept[i4 - w] && kept[i4 + w]) alpha[i4] = 255;
+      }
+    }
+    var tmp = new Uint8ClampedArray(N), aout = new Uint8ClampedArray(N);
+    for (var y5 = 0; y5 < h; y5++) {
+      for (var x5 = 0; x5 < w; x5++) {
+        var i5 = y5 * w + x5;
+        var a0 = alpha[i5], aL = x5 > 0 ? alpha[i5 - 1] : a0, aR = x5 < w - 1 ? alpha[i5 + 1] : a0;
+        tmp[i5] = (aL + a0 * 2 + aR) / 4;
+      }
+    }
+    for (var y6 = 0; y6 < h; y6++) {
+      for (var x6 = 0; x6 < w; x6++) {
+        var i6 = y6 * w + x6;
+        var b0 = tmp[i6], bU = y6 > 0 ? tmp[i6 - w] : b0, bD = y6 < h - 1 ? tmp[i6 + w] : b0;
+        var av = (bU + b0 * 2 + bD) / 4;
+        aout[i6] = Math.max(0, Math.min(255, (av - 70) * 255 / 120));
+      }
+    }
+    for (var i7 = 0; i7 < N; i7++) d[i7 * 4 + 3] = aout[i7];
+    cx.putImageData(id, 0, 0);
+
+    /* 6) 裁到内容外接框 + 少量留白，最长边不超过 640 */
+    var pad = Math.round(Math.max(4, Math.max(bx1 - bx0 + 1, by1 - by0 + 1) * 0.04));
+    var cx0 = Math.max(0, bx0 - pad), cy0 = Math.max(0, by0 - pad), cx1 = Math.min(w - 1, bx1 + pad), cy1 = Math.min(h - 1, by1 + pad);
+    var cw = cx1 - cx0 + 1, ch = cy1 - cy0 + 1;
+    var outCv = document.createElement("canvas");
+    var osc = Math.min(1, 640 / Math.max(cw, ch));
+    outCv.width = Math.max(1, Math.round(cw * osc));
+    outCv.height = Math.max(1, Math.round(ch * osc));
+    var oc = outCv.getContext("2d");
+    oc.imageSmoothingQuality = "high";
+    oc.drawImage(cv, cx0, cy0, cw, ch, 0, 0, outCv.width, outCv.height);
+    return { ok: ok, canvas: outCv, ratio: keepRatio, removed: 1 - keepRatio, reason: reason };
+  }
+
+  /* 相框模式：按 zoom / 拖动偏移裁出正方形 */
+  function drawFrame(ctx, img, zoom, panX, panY, size) {
+    var iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+    var base = Math.max(size / iw, size / ih);
+    var s = base * (zoom || 1);
+    var dw = iw * s, dh = ih * s;
+    var maxX = Math.max(0, (dw - size) / 2), maxY = Math.max(0, (dh - size) / 2);
+    var ox = clamp(panX || 0, -maxX, maxX), oy = clamp(panY || 0, -maxY, maxY);
+    var dx = (size - dw) / 2 + ox, dy = (size - dh) / 2 + oy;
+    ctx.clearRect(0, 0, size, size);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, size, size);
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, dx, dy, dw, dh);
+    return { x: ox, y: oy, maxX: maxX, maxY: maxY };
+  }
+
+  var up = { open: false, img: null, name: "", mode: "cutout", cut: null, zoom: 100, panX: 0, panY: 0, slot: 0, drag: null };
+
+  function upDraw() {
+    if (!upCanvas || !up.img) return;
+    var ctx = upCanvas.getContext("2d");
+    var S = 512;
+    if (up.mode === "frame") {
+      upCanvas.classList.add("framed");
+      var c = drawFrame(ctx, up.img, up.zoom / 100, up.panX, up.panY, S);
+      up.panX = c.x; up.panY = c.y;
+    } else {
+      upCanvas.classList.remove("framed");
+      ctx.clearRect(0, 0, S, S);
+      var src = (up.cut && up.cut.canvas) ? up.cut.canvas : null;
+      if (src) {
+        var sc = Math.min(S / src.width, S / src.height) * 0.92;
+        var dw = src.width * sc, dh = src.height * sc;
+        ctx.imageSmoothingQuality = "high";
+        ctx.drawImage(src, (S - dw) / 2, (S - dh) / 2, dw, dh);
+      } else {
+        var sc2 = Math.min(S / up.img.naturalWidth, S / up.img.naturalHeight) * 0.92;
+        var dw2 = up.img.naturalWidth * sc2, dh2 = up.img.naturalHeight * sc2;
+        ctx.drawImage(up.img, (S - dw2) / 2, (S - dh2) / 2, dw2, dh2);
+      }
+    }
+    /* 模式按钮 / 控件显隐 / 提示 */
+    if (upMode) {
+      Array.prototype.forEach.call(upMode.querySelectorAll("[data-mode]"), function (b) {
+        b.classList.toggle("on", b.getAttribute("data-mode") === up.mode);
+      });
+    }
+    if (upZoomRow) upZoomRow.style.display = up.mode === "frame" ? "" : "none";
+    if (upZoom) upZoom.value = String(up.zoom);
+    if (upZoomVal) upZoomVal.textContent = up.zoom + "%";
+    if (upHint) {
+      if (up.mode === "cutout") {
+        if (up.cut && up.cut.ok) upHint.textContent = "已去掉近似纯色 / 深色的背景（去掉了约 " + Math.round(up.cut.removed * 100) + "% 的背景）。边缘不干净或背景太复杂的话，改用「相框模式」。";
+        else if (up.cut && up.cut.reason === "tooMuch") upHint.textContent = "这张图几乎整张都被当成背景了，自动抠图不适合它，请改用「相框模式」。";
+        else if (up.cut && up.cut.reason === "tooLittle") upHint.textContent = "没识别出明显背景（照片、渐变或复杂背景），自动抠图不干净，请改用「相框模式」。";
+        else upHint.textContent = "这张图背景比较复杂，自动抠图效果不好，建议改用「相框模式」。";
+      } else {
+        upHint.textContent = "相框模式不抠图：图片会放进圆角小卡片里。在预览图上按住拖动可调整位置，滑块缩放。";
+      }
+    }
+  }
+  function upPickSlot(preferEmpty) {
+    var firstEmpty = -1;
+    for (var i = 0; i < MAX_SLOTS; i++) {
+      if (validSlot(slots[i])) {
+        if (upSlot) {
+          var o = document.createElement("option");
+          o.value = String(i); o.textContent = "槽位 " + (i + 1) + "（覆盖已有）";
+          upSlot.appendChild(o);
+        }
+      } else if (firstEmpty < 0) firstEmpty = i;
+    }
+    if (upSlot) {
+      for (var j = 0; j < MAX_SLOTS; j++) {
+        if (!validSlot(slots[j])) {
+          var o2 = document.createElement("option");
+          o2.value = String(j); o2.textContent = "槽位 " + (j + 1) + "（空）";
+          upSlot.appendChild(o2);
+        }
+      }
+      up.slot = (firstEmpty >= 0) ? firstEmpty : 0;
+      upSlot.value = String(up.slot);
+    }
+  }
+  function openUpload(img, name) {
+    up.open = true; up.img = img; up.name = name || "我的宠物"; up.mode = "cutout";
+    up.zoom = 100; up.panX = 0; up.panY = 0; up.cut = null; up.drag = null;
+    if (upSlot) upSlot.innerHTML = "";
+    upPickSlot(true);
+    try { up.cut = cutoutImage(img); } catch (e) { up.cut = null; }
+    if (upMask) { upMask.classList.add("on"); upMask.setAttribute("aria-hidden", "false"); }
+    document.body.classList.add("pet-up-open");
+    upDraw();
+    if (upClose) { try { upClose.focus(); } catch (e) {} }
+  }
+  function closeUpload() {
+    if (!up.open) return;
+    up.open = false; up.drag = null; up.img = null; up.cut = null;
+    if (upMask) { upMask.classList.remove("on"); upMask.setAttribute("aria-hidden", "true"); }
+    document.body.classList.remove("pet-up-open");
+  }
+  function handlePetFile(file) {
+    if (!file) return;
+    var nm = String(file.name || "");
+    var extOk = /\.(jpe?g|png|webp)$/i.test(nm);
+    var typeOk = !file.type || file.type === "image/jpeg" || file.type === "image/png" || file.type === "image/webp";
+    if (!typeOk || /svg/i.test(file.type || "") || (!file.type && !extOk)) {
+      if (window.__petToast) window.__petToast("请选择 JPG / PNG / WebP 图片（不支持 SVG）");
+      return;
+    }
+    if (file.size > MAX_FILE) {
+      if (window.__petToast) window.__petToast("图片太大了（超过 15MB），请换一张小一点的");
+      return;
+    }
+    var r = new FileReader();
+    r.onload = function () {
+      loadImageFromDataURL(String(r.result || "")).then(function (im) {
+        openUpload(im, nm.replace(/\.[^.]+$/, "").slice(0, 16) || "我的宠物");
+      }).catch(function () {
+        if (window.__petToast) window.__petToast("浏览器打不开这种图片格式，请换成 JPG / PNG / WebP");
+      });
+    };
+    r.onerror = function () { if (window.__petToast) window.__petToast("读取图片失败，请再试一次"); };
+    r.readAsDataURL(file);
+  }
+  function openUploadFromDataURL(dataUrl, name) {
+    return loadImageFromDataURL(dataUrl).then(function (im) { openUpload(im, name || "我的宠物"); return true; });
+  }
+  function saveUpload() {
+    if (!up.open || !up.img) return false;
+    var data = "", mode = up.mode, w = 0, h = 0;
+    if (mode === "cutout") {
+      if (!up.cut || !up.cut.canvas) { if (window.__petToast) window.__petToast("这张图没能抠出来，请改用「相框模式」"); return false; }
+      if (!up.cut.ok) { if (window.__petToast) window.__petToast("自动抠图效果不理想，请改用「相框模式」"); return false; }
+      data = encodeCanvas(up.cut.canvas);
+      w = up.cut.canvas.width; h = up.cut.canvas.height;
+    } else {
+      var cv = document.createElement("canvas"); cv.width = 512; cv.height = 512;
+      var ctx = cv.getContext("2d");
+      drawFrame(ctx, up.img, up.zoom / 100, up.panX, up.panY, 512);
+      data = encodeCanvas(cv);
+      w = 512; h = 512;
+    }
+    if (!data || data.indexOf("data:image/") !== 0) { if (window.__petToast) window.__petToast("图片处理失败，请换一张试试"); return false; }
+    var slot = parseInt(upSlot ? upSlot.value : up.slot, 10);
+    if (!(slot >= 0 && slot < MAX_SLOTS)) slot = 0;
+    var rec = { data: data, mode: mode, name: String(up.name || "我的宠物").slice(0, 16), w: w, h: h, ts: Date.now() };
+    var finish = function () {
+      slots[slot] = rec;
+      closeUpload();
+      applyLook({ kind: "custom", slot: slot }).then(function () {
+        if (window.__petToast) window.__petToast("已换成你的小宠物（只保存在本机）");
+      });
+    };
+    idbSet(SLOT_PREFIX + slot, rec).then(finish).catch(function () {
+      if (window.__petToast) window.__petToast("保存失败：浏览器不允许本地存储图片");
+    });
+    return true;
+  }
+  if (petUploadBtn) petUploadBtn.addEventListener("click", function () { if (petFile) petFile.click(); });
+  if (petFile) petFile.addEventListener("change", function () {
+    var f = petFile.files && petFile.files[0];
+    handlePetFile(f);
+    try { petFile.value = ""; } catch (e) {}
+  });
+  if (upClose) upClose.addEventListener("click", closeUpload);
+  if (upCancel) upCancel.addEventListener("click", closeUpload);
+  if (upMask) upMask.addEventListener("pointerdown", function (e) { if (e.target === upMask) closeUpload(); });
+  if (upMode) upMode.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-mode]") : null;
+    if (!b) return;
+    up.mode = b.getAttribute("data-mode") === "frame" ? "frame" : "cutout";
+    upDraw();
+  });
+  if (upZoom) upZoom.addEventListener("input", function () {
+    up.zoom = clamp(parseFloat(upZoom.value) || 100, 100, 260);
+    upDraw();
+  });
+  if (upSlot) upSlot.addEventListener("change", function () { up.slot = parseInt(upSlot.value, 10) || 0; });
+  if (upCanvas) {
+    upCanvas.addEventListener("pointerdown", function (e) {
+      if (up.mode !== "frame" || !up.open) return;
+      up.drag = { x: e.clientX, y: e.clientY, px: up.panX, py: up.panY };
+      try { upCanvas.setPointerCapture(e.pointerId); } catch (err) {}
+      upCanvas.classList.add("dragging");
+      if (e.cancelable) e.preventDefault();
+    });
+    upCanvas.addEventListener("pointermove", function (e) {
+      if (!up.drag) return;
+      var r = upCanvas.getBoundingClientRect();
+      var k = 512 / Math.max(1, r.width);
+      up.panX = up.drag.px + (e.clientX - up.drag.x) * k;
+      up.panY = up.drag.py + (e.clientY - up.drag.y) * k;
+      upDraw();
+    });
+    var endUpDrag = function () {
+      if (!up.drag) return;
+      up.drag = null;
+      upCanvas.classList.remove("dragging");
+    };
+    upCanvas.addEventListener("pointerup", endUpDrag);
+    upCanvas.addEventListener("pointercancel", endUpDrag);
+  }
+  if (upSave) upSave.addEventListener("click", saveUpload);
 
   /* ---------- 4. 悬浮菜单：鼠标移到角色上弹出，移开自动收起 ---------- */
   function cancelHide() {
@@ -26799,7 +27910,7 @@ setupPreviewBanner();
   var bubbleTimer = null, bubblePopTimer = null, blurring = false;
 
   function pickLine(mood) {
-    var pool = POOLS[mood];
+    var pool = linePool(mood);
     if (!pool || !pool.length) return null;
     var i = Math.floor(Math.random() * pool.length);
     if (pool.length > 1 && i === lastPick[mood]) {
@@ -26834,8 +27945,8 @@ setupPreviewBanner();
     if (!line) return;
     clearTimeout(bubbleTimer);
     bubbleText.textContent = line.t;
-    bubbleText.setAttribute("lang", line.lang === "ja" ? "ja" : "ko");
-    bubbleEmo.textContent = line.e;
+    bubbleText.setAttribute("lang", line.lang === "ja" ? "ja" : (line.lang === "ko" ? "ko" : "zh"));
+    bubbleEmo.textContent = line.e || "";
     bubble.classList.remove("show");
     positionBubble();
     void bubble.offsetWidth; /* 强制重排，保证淡入动画每次触发 */
@@ -26931,7 +28042,10 @@ setupPreviewBanner();
     hideMenu();
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && menuOpen) hideMenu();
+    if (e.key === "Escape") {
+      if (up.open) { closeUpload(); return; }
+      if (menuOpen) hideMenu();
+    }
   });
 
   /* 窗口尺寸变化：按当前百分比重算宽度（100% = 桌面 172 / 手机 132），重新夹紧位置并跟随移动浮层 */
@@ -26946,7 +28060,11 @@ setupPreviewBanner();
   /* ---------- 7. 启动 ---------- */
   loadSize();
   loadPos();
+  loadLook();
+  loadLines();
   pet.classList.add("pet-ready");
+  if (look.kind === "preset") applyLook(look, { noSave: true });
+  renderPetPick();
   if (petImg && petImg.decode) {
     petImg.decode().then(function () {
       if (pinned) setPos(pos.x, pos.y); else { var d = defaultPos(); setPos(d.x, d.y); }
@@ -26955,12 +28073,22 @@ setupPreviewBanner();
   window.addEventListener("load", function () {
     if (pinned) setPos(pos.x, pos.y); else { var d = defaultPos(); setPos(d.x, d.y); }
   });
+  /* 自定义槽位放在 IndexedDB，异步读取；读完后如果当前形象是自定义的就换上去 */
+  Promise.all([0, 1, 2].map(function (i) {
+    return idbGet(SLOT_PREFIX + i).catch(function () { return null; });
+  })).then(function (arr) {
+    slots = arr.map(function (v) { return validSlot(v) ? v : null; });
+    if (rawLook && rawLook.kind === "custom" && validSlot(slots[rawLook.slot | 0])) applyLook(rawLook, { noSave: true });
+    else renderPetPick();
+  }).catch(function () { renderPetPick(); });
 
   /* 调试 / 测试用钩子（不影响正常使用） */
   window.__petdbg = {
     POOLS: POOLS,
+    PRESETS: PRESET_LIST,
     pos: pos,
     MIN_P: MIN_P, MAX_P: MAX_P,
+    MAX_SLOTS: MAX_SLOTS,
     isMenuOpen: function () { return menuOpen; },
     isBubbleShown: function () { return bubble.classList.contains("show"); },
     isPinned: function () { return pinned; },
@@ -26971,6 +28099,23 @@ setupPreviewBanner();
     loadSize: loadSize,
     saveSize: saveSize,
     defaultPos: defaultPos,
+    getLook: function () { return { kind: look.kind, id: look.id, slot: look.slot }; },
+    getSavedLook: function () { return rawLook ? { kind: rawLook.kind, id: rawLook.id, slot: rawLook.slot } : null; },
+    setLook: function (l) { return applyLook(l); },
+    getSlots: function () { return slots.slice(); },
+    isFramed: function () { return pet.classList.contains("framed"); },
+    loadLook: loadLook,
+    cutoutImage: cutoutImage,
+    openUpload: openUpload,
+    openUploadFromDataURL: openUploadFromDataURL,
+    saveUpload: saveUpload,
+    closeUpload: closeUpload,
+    uploadState: function () { return { open: up.open, mode: up.mode, zoom: up.zoom, panX: up.panX, panY: up.panY, slot: up.slot, cutOk: !!(up.cut && up.cut.ok), cutReason: up.cut ? up.cut.reason : "" }; },
+    getLines: function () { return { cheer: customLines.cheer.slice(), tired: customLines.tired.slice(), play: customLines.play.slice(), fight: customLines.fight.slice() }; },
+    saveLines: saveLines,
+    linePool: linePool,
+    detectLang: detectLang,
+    renderPetPick: renderPetPick,
     bubbleInfo: function () {
       return {
         text: bubbleText.textContent,
