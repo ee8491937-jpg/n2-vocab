@@ -24692,7 +24692,7 @@ function normalize(raw){
   s.settings.oldReview=[0,3,5].indexOf(Number(s.settings.oldReview))>=0?Number(s.settings.oldReview):3;
   s.log=Array.isArray(raw.log)?raw.log.filter(function(x){return x&&x.t&&x.id}).slice(0,1000):[];
   s.sessions=(raw.sessions&&typeof raw.sessions==="object")?{jp:(raw.sessions.jp&&Array.isArray(raw.sessions.jp.queue))?raw.sessions.jp:null,kr:(raw.sessions.kr&&Array.isArray(raw.sessions.kr.queue))?raw.sessions.kr:null}:{jp:null,kr:null};
-  if(raw.session&&typeof raw.session==="object"&&Array.isArray(raw.session.queue)){var _sv=vocabOf(s);if(!s.sessions[_sv])s.sessions[_sv]=raw.session}
+  if(raw.session&&typeof raw.session==="object"&&Array.isArray(raw.session.queue)){var _lw=raw.session.queue.length?byId(raw.session.queue[0]):null,_lv=(_lw&&isKrWord(_lw))?"kr":"jp";if(raw.session.vocab!=="kr"&&raw.session.vocab!=="jp")raw.session.vocab=_lv;var _slot=raw.session.vocab;if(!s.sessions[_slot])s.sessions[_slot]=raw.session}
   s.extra=(raw.extra&&raw.extra.date===todayKey())?{date:raw.extra.date,n:Number(raw.extra.n)||0}:{date:"",n:0};
   s.loop=(raw.loop&&raw.loop.date===todayKey())?{date:raw.loop.date,r1done:Number(raw.loop.r1done)||0,r2done:Number(raw.loop.r2done)||0}:{date:"",r1done:0,r2done:0};
   s.quote=(raw.quote&&raw.quote.date===todayKey())?{date:raw.quote.date,jp:Number(raw.quote.jp)||0,kr:Number(raw.quote.kr)||0}:{date:"",jp:0,kr:0};
@@ -25199,7 +25199,8 @@ function buildSession(silent){
 }
 function ensureSession(){
   var s=state.session;
-  if(!s||s.date!==todayKey()||!Array.isArray(s.queue)||(s.vocab&&s.vocab!==curVocab())){buildSession(true);return}
+  if(!s||s.date!==todayKey()||!Array.isArray(s.queue)||s.vocab!==curVocab()){buildSession(true);return}
+  for(var _qi=0;_qi<s.queue.length;_qi++){var _qw=byId(s.queue[_qi]);if(!_qw||isKrWord(_qw)!==isKrVocab()){buildSession(true);return}}
   if(typeof s.idx!=="number")s.idx=0;
   if(!s.counts)s.counts={again:0,hard:0,good:0};
   if(!s.meta)s.meta={due:0,new:0};
@@ -25225,7 +25226,7 @@ function pendingAgainIds(){
   var now=Date.now(),today=todayKey(),out=[];
   Object.keys(state.progress).forEach(function(id){
     var p=state.progress[id];
-    if(p&&p.stage<0&&p.seen>0&&p.due>now&&p.last&&dayKey(new Date(p.last))===today&&byId(id))out.push({id:id,due:p.due});
+    if(p&&p.stage<0&&p.seen>0&&p.due>now&&p.last&&dayKey(new Date(p.last))===today&&idInCurVocab(id))out.push({id:id,due:p.due});
   });
   out.sort(function(a,b){return a.due-b.due});
   return out.map(function(x){return x.id});
@@ -25270,7 +25271,7 @@ function owedExtraIds(){
   var today=todayKey(),out=[];
   Object.keys(state.progress).forEach(function(id){
     var p=state.progress[id];
-    if(p&&p.seen>0&&p.reDate===today&&p.reDone===0&&byId(id))out.push(id);
+    if(p&&p.seen>0&&p.reDate===today&&p.reDone===0&&idInCurVocab(id))out.push(id);
   });
   return out;
 }
@@ -25280,7 +25281,7 @@ function pendingSecondIds(s){
   if(s&&Array.isArray(s.queue))for(var i=Math.max(0,s.idx||0);i<s.queue.length;i++)inQ[s.queue[i]]=1;
   Object.keys(state.progress).forEach(function(id){
     var p=state.progress[id];
-    if(p&&p.seen>0&&p.reDate===today&&p.reDone===0&&!inQ[id]&&byId(id))out.push(id);
+    if(p&&p.seen>0&&p.reDate===today&&p.reDone===0&&!inQ[id]&&idInCurVocab(id))out.push(id);
   });
   return out;
 }
@@ -25414,7 +25415,7 @@ function reviewWrong(){
   var today=todayKey(),ids=[],seen={};
   state.log.forEach(function(x){
     if(dayKey(new Date(x.t))!==today||seen[x.id])return;
-    if(x.kind!=="good"){seen[x.id]=1;if(byId(x.id))ids.push(x.id)}
+    if(x.kind!=="good"){seen[x.id]=1;if(byId(x.id)&&idInCurVocab(x.id))ids.push(x.id)}
   });
   if(!ids.length){toast("今天没有错词记录");return}
   var q=state.settings.order==="random"?shuffle(ids):ids;
@@ -26062,7 +26063,7 @@ function openWordForm(opts){
     var s2=t.closest("[data-speak2]");
     if(s2){speak(s2.getAttribute("data-speak2"));return}
   },true);
-  try{window.__jpdbg={toast:toast,flip:flip,switchView:switchView,setMode:setMode,setBothLead:setBothLead,buildReviewOnly:buildReviewOnly,exitReviewOnly:exitReviewOnly,vocabWords:vocabWords,curVocab:curVocab,isKrWord:isKrWord,cogOf:cogOf,V11:V11,renderModeBar:renderModeBar,openComingSoon:openComingSoon,homeCounts:homeCounts,renderBrowse:renderBrowse,renderStats:renderStats,openDetail:openDetail,deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
+  try{window.__jpdbg={toast:toast,flip:flip,switchView:switchView,reviewWrong:reviewWrong,extraNew:extraNew,setMode:setMode,setBothLead:setBothLead,buildReviewOnly:buildReviewOnly,exitReviewOnly:exitReviewOnly,vocabWords:vocabWords,curVocab:curVocab,isKrWord:isKrWord,cogOf:cogOf,V11:V11,renderModeBar:renderModeBar,openComingSoon:openComingSoon,homeCounts:homeCounts,renderBrowse:renderBrowse,renderStats:renderStats,openDetail:openDetail,deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
 })();
 
 /* ========== speech ========== */
@@ -27082,6 +27083,7 @@ function vocabOf(st){var se=(st&&st.settings)||{};if(se.mode==="kr")return "kr";
 function curVocab(){return vocabOf(state)}
 function isKrVocab(){return curVocab()==="kr"}
 function vocabWords(v){v=v||curVocab();var ws=allWords();return ws.filter(function(w){return (v==="kr")===isKrWord(w)})}
+function idInCurVocab(id){var w=byId(id);return !!w&&(isKrWord(w)===isKrVocab())}
 function bindV11State(s){
   if(!s.sessions||typeof s.sessions!=="object")s.sessions={jp:null,kr:null};
   if(!("jp" in s.sessions))s.sessions.jp=null;
