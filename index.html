@@ -1486,7 +1486,6 @@ html[data-theme="bear"] .pet-up-preview{border-color:#edd6b0;background:conic-gr
 .kr-ja small{font-size:12.5px;color:var(--indigo)}
 .kr-hanja{font-size:12px;color:var(--faint);letter-spacing:.08em}
 .cog-hint{text-align:center;font-size:11.5px;color:var(--gold);margin:-2px 0 8px}
-.dual-chip{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:11.5px;font-weight:700;color:var(--indigo);background:var(--indigo-soft);border-radius:999px;padding:3px 10px;margin-bottom:2px}
 .ans-row .ex-ko{color:var(--ink)}
 .ans-row .ex-ja{color:var(--ink)}
 .ans-row .ja-eq{font-size:15px;color:var(--ink);font-weight:700;font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","Songti SC",serif}
@@ -1515,7 +1514,6 @@ html[data-theme="bear"] .pet-up-preview{border-color:#edd6b0;background:conic-gr
 .review-banner[hidden]{display:none}
 .review-banner b{font-weight:800}
 body[data-mode="kr"] .word-main{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Jua",sans-serif;letter-spacing:0}
-body[data-mode="both"] .review-banner{background:var(--indigo-soft);border-color:rgba(47,74,94,.25);color:var(--indigo)}
 body.focus-mode .mode-bar{display:none}
 @media(max-width:640px){
   .mode-bar{padding:7px 9px;gap:6px;border-radius:14px}
@@ -1566,7 +1564,6 @@ try{var __t=JSON.parse(localStorage.getItem("n2vocab_v2_state")||"{}");if(__t&&_
     <div class="mode-seg" role="tablist" aria-label="学习模式">
       <button class="mode-btn on" type="button" role="tab" aria-selected="true" data-mode="jp">🇯🇵 日语模式</button>
       <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="kr">🇰🇷 韩语模式</button>
-      <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="both">🇯🇵🇰🇷 日韩对照</button>
     </div>
     <div class="mode-extra" id="modeExtra"></div>
   </div>
@@ -24668,7 +24665,8 @@ function normalize(raw){
   s.settings=Object.assign(s.settings,(raw.settings&&typeof raw.settings==="object")?raw.settings:{});
   s.settings.dailyNew=Math.max(5,Math.min(80,Number(s.settings.dailyNew)||20));
   if(["random","sequential"].indexOf(s.settings.order)<0)s.settings.order="random";
-  if(["jp","kr","both"].indexOf(s.settings.mode)<0)s.settings.mode="jp";
+  if(s.settings.mode==="both")s.settings.mode=(s.settings.bothLead==="kr")?"kr":"jp";
+  if(["jp","kr"].indexOf(s.settings.mode)<0)s.settings.mode="jp";
   if(["jp","kr"].indexOf(s.settings.bothLead)<0)s.settings.bothLead="jp";
   if(["N2first","all","N2","N3","N4"].indexOf(s.settings.newScope)<0)s.settings.newScope="N2first";
   s.settings.autoPronounce=!!s.settings.autoPronounce;
@@ -25496,7 +25494,6 @@ function renderStudy(){
   }else{
     var stageTxt=p?STAGES[p.stage]:STAGES[-1];
     var nextTxt=(p&&p.due>Date.now())?" · 下次复习 "+fmtDateTime(p.due):"";
-    var dual=(state.settings.mode==="both");
     var exKo=(V11.exKo&&V11.exKo[w.id])||"";
     var rows="";
     rows+='<div class="ans-row"><span class="ans-label">释义</span><div class="cn">'+esc(w.cn)+'</div></div>';
@@ -25514,7 +25511,6 @@ function renderStudy(){
     html='<div class="study-card back enter">'+
       '<div class="card-top"><div class="badges">'+badges+'</div>'+speakBtn+'</div>'+
       '<div class="word-back"><span class="wb-word">'+esc(w.word)+'</span><span class="wb-reading">'+esc(w.reading||"")+'</span></div>'+
-      (dual?'<div class="dual-chip">'+(isKr?"🇰🇷 韩语词条 · 附日语例句对照":"🇯🇵 日语词条 · 附韩语例句对照")+'</div>':"")+
       '<div class="answer">'+rows+'</div>'+
       noteBarHtml(w.id)+
       (isKr?drillHtml(w):litHtml(w))+
@@ -26063,7 +26059,7 @@ function openWordForm(opts){
     var s2=t.closest("[data-speak2]");
     if(s2){speak(s2.getAttribute("data-speak2"));return}
   },true);
-  try{window.__jpdbg={toast:toast,flip:flip,switchView:switchView,reviewWrong:reviewWrong,extraNew:extraNew,setMode:setMode,setBothLead:setBothLead,buildReviewOnly:buildReviewOnly,exitReviewOnly:exitReviewOnly,vocabWords:vocabWords,curVocab:curVocab,isKrWord:isKrWord,cogOf:cogOf,V11:V11,renderModeBar:renderModeBar,openComingSoon:openComingSoon,homeCounts:homeCounts,renderBrowse:renderBrowse,renderStats:renderStats,openDetail:openDetail,deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
+  try{window.__jpdbg={toast:toast,flip:flip,switchView:switchView,reviewWrong:reviewWrong,extraNew:extraNew,setMode:setMode,buildReviewOnly:buildReviewOnly,exitReviewOnly:exitReviewOnly,vocabWords:vocabWords,curVocab:curVocab,isKrWord:isKrWord,cogOf:cogOf,V11:V11,renderModeBar:renderModeBar,openComingSoon:openComingSoon,homeCounts:homeCounts,renderBrowse:renderBrowse,renderStats:renderStats,openDetail:openDetail,deinflect:deinflect,lookup:dictLookup,parseDict:parseDict,entries:function(){return DICT},add:addFromEntry,save:saveCustomWord,openForm:openWordForm,lyricsFor:lyricsFor,dictCount:function(){parseDict();return DICT.length},getState:function(){return state},setState:function(x){state=x},buildSession:buildSession,ensureSession:ensureSession,rate:rate,isDue:isDue,startOfDay:startOfDay,dueAfterDays:dueAfterDays,INTERVALS:INTERVALS,pendingSecondIds:pendingSecondIds,placeSecondRound:scheduleExtra,scheduleExtra:scheduleExtra,owedExtraIds:owedExtraIds,drainDueAgain:drainDueAgain,loopState:loopState,commit:commit,renderStudy:renderStudy,renderAll:renderAll,renderSettings:renderSettings,normalize:normalize,renderHome:renderHome,quoteState:quoteState,pickQuote:pickQuote,speakLang:speakLang,homeGoStudy:homeGoStudy,curTheme:curTheme,setTheme:setTheme,toggleTheme:toggleTheme,toggleThemePop:toggleThemePop,THEMES:THEMES,applyTheme:applyTheme,applyWallpaper:applyWallpaper,syncWallView:syncWallView,renderAppearance:renderAppearance,wallActive:wallActive,wallCfg:wallCfg,setWall:setWall,previewWall:previewWall,removeWallpaper:removeWallpaper,applyWallImage:applyWallImage,handleWallFile:handleWallFile,loadWallpaper:loadWallpaper,wallPreset:wallPreset,WALL_PRESETS:WALL_PRESETS,getWallImg:function(){return wallImgData},setWallImg:function(d,n){wallImgData=d||"";wallImgName=n||""},idbGet:idbGet,idbSet:idbSet,themePopOpen:function(){var p=$("#themePop");return !!(p&&p.classList.contains("on"))}}}catch(e){}
 })();
 
 /* ========== speech ========== */
@@ -26387,7 +26383,7 @@ function openHelp(){
       '<li><b>主题与壁纸</b>：右上角的月亮 / 小花按钮会打开主题面板，可在「经典米白 / 经典深色 / 奶油粉少女 / 轻松熊」之间切换（点右上角按钮还能按顺序轮换）；奶油粉少女和轻松熊主题会把整页配色、按钮、选框、开关、学习卡和字体（圆体）都换成对应的可爱风格，轻松熊主题是焦糖棕 + 四叶草绿，背景和卡片上有四叶草小装饰。「设置 → 主题与壁纸」里可以单独设置壁纸：内置蕾丝餐盘 / 奶油波点 / 粉格纹 / 樱花渐变 / 薄荷奶油，也可以上传自己的图片，并调节不透明度、模糊、柔化遮罩、显示方式（铺满 / 完整 / 平铺）和显示范围（全站 / 仅首页 / 首页+学习页）。主题和壁纸参数随进度一起保存；上传的图片只保存在本机浏览器。</li>'+
       '<li><b>陪伴小宠物</b>：右下角的小家伙会陪着你学习。鼠标移上去会弹出四个心情选项（응원해줘 / 너무 힘들어 / 그냥 놀고 싶어 / 더 힘내자），点一句就会冒出随机的日语 / 韩语打气短句和韩文字符小表情，几秒后自动淡出；嫌它挡屏幕的话，可以去「设置 → 主题与壁纸 → 学习陪伴小宠物」里拖动滑块调大小（50% – 200%，立即生效）；按住它可以拖到页面任意位置，位置会记住，菜单和气泡会自动换边避开屏幕边缘。在「设置 → 主题与壁纸 → 学习陪伴小宠物」里还能换内置形象（轻松熊 / 吉伊），或上传自己的图片当宠物：默认「自动抠图」会尽量去掉纯色或深色背景，背景太复杂就用「相框模式」裁成圆角小卡片，最多保存 3 只；也能给四类气泡各写几句自己的台词（每行一句）。自定义图片和台词只保存在本机浏览器。</li>'+
       '<li><b>专注模式</b>：学习页右上角点「专注」或按 <kbd>F</kbd>，会隐藏顶部导航、侧栏、底部标签和小宠物，只留卡片和三个评分按钮；按 <kbd>Esc</kbd> 或右上角「退出专注」返回。</li>'+
-       '<li><b>学习模式</b>：顶部「🇯🇵 日语模式 / 🇰🇷 韩语模式 / 🇯🇵🇰🇷 日韩对照」随时切换。日语模式学 N2 核心 708 词（背面附韩语例句与名著摘抄）；韩语模式学 CATTI 三级核心 200 词（词条下方给日语对应，背面有韩语例句、日语例句和「实战演练」）；日韩对照模式可选「以日语词条为主 / 以韩语词条为主」，同一张卡同时显示日语例句和韩语例句。各词库的学习进度独立记录，切换模式不会丢。</li>'+
+       '<li><b>学习模式</b>：顶部「🇯🇵 日语模式 / 🇰🇷 韩语模式」随时切换。日语模式学 N2 核心 708 词（背面附韩语例句与名著摘抄）；韩语模式学 CATTI 三级核心 200 词（词条下方给日语对应，背面有韩语例句、日语例句和「实战演练」）。两个模式本身互相嵌套：学日语时用韩语锚定，学韩语时用日语锚定。各词库进度独立记录，切换模式不会丢。</li>'+
       '<li><b>只复习到期词（专项复习）</b>：首页「🎯 只复习到期词」或学习页右上角同名按钮，会把「待复习」的到期词单独排成一个队列（不混新词）；学习页顶部会出现「专项复习中」提示条，随时可点「返回今日学习」。</li>'+
       '<li><b>漢字語标签</b>：卡片上的 🏷️ 漢字語 表示日韩共享汉字词（写法、词义相同，读音相近，如 曖昧＝애매）；🏷️ 同形异义 表示写法相近但意思不同（如 愛人≠애인），点标签会弹出提示。</li>'+
       '<li><b>摘抄与实战演练</b>：日语词条背面附 📖 名著摘抄（青空文库公版作品原文 + 出处 + 参考译文）或 📖 原创语境（为练语境编写的例句，会明确标注）；韩语词条背面附 🎯 实战演练（CATTI 三级风格模拟演练，非官方真题），点「显示答案与解析」看答案。</li>'+
@@ -27079,7 +27075,7 @@ function toast(msg){
 
 /* ========== v11：日韩双语模式 / 专项复习 / 漢字語 / 双语例句 / 摘抄 / 实战演练 ========== */
 function isKrWord(w){return !!(w&&(w.vocab==="kr"||w.level==="CATTI3"))}
-function vocabOf(st){var se=(st&&st.settings)||{};if(se.mode==="kr")return "kr";if(se.mode==="both"&&se.bothLead==="kr")return "kr";return "jp"}
+function vocabOf(st){var se=(st&&st.settings)||{};if(se.mode==="kr"||(se.mode==="both"&&se.bothLead==="kr"))return "kr";return "jp"}
 function curVocab(){return vocabOf(state)}
 function isKrVocab(){return curVocab()==="kr"}
 function vocabWords(v){v=v||curVocab();var ws=allWords();return ws.filter(function(w){return (v==="kr")===isKrWord(w)})}
@@ -27131,7 +27127,7 @@ function drillHtml(w){
 }
 function renderModeBar(){
   var bar=$("#modeBar");if(!bar)return;
-  var mode=state.settings.mode||"jp",lead=state.settings.bothLead||"jp";
+  var mode=state.settings.mode||"jp";
   document.body.setAttribute("data-mode",mode);
   $$("#modeBar .mode-btn").forEach(function(b){
     var on=b.getAttribute("data-mode")===mode;
@@ -27145,38 +27141,26 @@ function renderModeBar(){
         '<button class="vchip soon" type="button" data-vocab="topik1" title="TOPIK 初级词库建设中">TOPIK 初级 🚧</button>'+
         '<button class="vchip soon" type="button" data-vocab="topik2" title="TOPIK 中级词库建设中">TOPIK 中级 🚧</button>'+
         '<button class="vchip soon" type="button" data-vocab="topik3" title="TOPIK 高级词库建设中">TOPIK 高级 🚧</button>';
-    }else if(mode==="both"){
-      ex.innerHTML='<span class="mode-hint">对照主线</span>'+
-        '<button class="vchip'+(lead==="jp"?" on":"")+'" type="button" data-lead="jp">🇯🇵 以日语词条为主</button>'+
-        '<button class="vchip'+(lead==="kr"?" on":"")+'" type="button" data-lead="kr">🇰🇷 以韩语词条为主</button>'+
-        '<span class="mode-hint">进度与所选词库共用</span>';
     }else{
       var ln=Object.keys(V11.lit||{}).length;
       ex.innerHTML='<span class="mode-hint">N2 核心 708 词 · 名著摘抄 '+ln+' 条 · 卡片背面附韩语例句</span>';
     }
   }
   var sub=$("#brandSub");
-  if(sub)sub.textContent=mode==="kr"?"韩语模式 · CATTI 三级核心 · 日语对应 · 实战演练":(mode==="both"?"日韩对照 · 双语例句同屏 · 汉字同源词标注":"日语模式 · N2 为主 · N3/N4 补充 · 乱序 SRS · 韩语例句");
+  if(sub)sub.textContent=mode==="kr"?"韩语模式 · CATTI 三级核心 · 日语对应 · 实战演练":"日语模式 · N2 为主 · N3/N4 补充 · 乱序 SRS · 韩语例句";
 }
 function setMode(m,quiet){
-  if(["jp","kr","both"].indexOf(m)<0)return;
+  if(m!=="jp"&&m!=="kr")return;
   var before=curVocab();
   state.settings.mode=m;
   var after=curVocab();
   if(state.session&&state.session.flipped)state.session.flipped=false;
   commit();ensureSession();renderModeBar();renderAll();
   if(!quiet){
-    var nm={jp:"🇯🇵 日语模式",kr:"🇰🇷 韩语模式",both:"🇯🇵🇰🇷 日韩对照模式"}[m];
+    var nm={jp:"🇯🇵 日语模式",kr:"🇰🇷 韩语模式"}[m];
     var tip=after!==before?(after==="kr"?" · 已切到韩语词库（CATTI 三级）":" · 已切到日语词库（N2 核心）"):"";
     toast("已切换到 "+nm+tip);
   }
-}
-function setBothLead(l,quiet){
-  l=l==="kr"?"kr":"jp";
-  state.settings.bothLead=l;
-  if(state.session&&state.session.flipped)state.session.flipped=false;
-  commit();ensureSession();renderModeBar();renderAll();
-  if(!quiet)toast(l==="kr"?"对照主线：🇰🇷 韩语词条（附日语例句对照）":"对照主线：🇯🇵 日语词条（附韩语例句对照）");
 }
 var SOON_INFO={
   topik1:{t:"TOPIK 初级",s:"TOPIK I · 1~2 级",d:"初级词表（规划约 1,500 词）：问候、校园、日常生活场景，每个词同样带中文释义、日语对应与双语例句。"},
@@ -27189,7 +27173,7 @@ function openComingSoon(key){
     '<ul class="help-list">'+
       '<li><b>这一版计划收录什么</b>：'+esc(it.d)+'</li>'+
       '<li><b>学习方式</b>：与 CATTI 三级完全一致 —— 韩语词条 + 日语对应 + 韩语例句 + 日语例句，翻面看双语例句，背面带语境演练。</li>'+
-      '<li><b>进度</b>：每个词库独立记录 SRS 进度，互不干扰；也可以在「日韩对照模式」里以韩语词条为主线学习。</li>'+
+      '<li><b>进度</b>：每个词库独立记录 SRS 进度，互不干扰；韩语模式即以韩语词条为主线，附日语对应与双语例句。</li>'+
       '<li><b>现在可以先学什么</b>：韩语模式已经上线 <b>CATTI 三级核心 200 词</b>（政治外交 / 经济贸易 / 社会民生 / 科技环境 / 文化教育 / 综合能力 六大主题）。先把这 200 词学扎实，新词库上线后会出现在同一个「词库」切换条里。</li>'+
     '</ul>'+
     '<div class="modal-actions"><button class="btn sm ghost" type="button" id="mClose2">知道了</button><button class="btn sm accent" type="button" id="soonGo">先去学 CATTI 三级 →</button></div>';
@@ -27221,8 +27205,6 @@ function bindV11Events(){
     var t=e.target;
     var mb=t.closest?t.closest(".mode-btn"):null;
     if(mb){setMode(mb.getAttribute("data-mode"));return}
-    var lv=t.closest?t.closest("[data-lead]"):null;
-    if(lv){setBothLead(lv.getAttribute("data-lead"));return}
     var vc=t.closest?t.closest("[data-vocab]"):null;
     if(vc){
       var k=vc.getAttribute("data-vocab");
