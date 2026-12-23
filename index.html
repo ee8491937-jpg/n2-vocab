@@ -25514,6 +25514,12 @@ function extraNew(){
 
 /* ========== render study ========== */
 function renderStudy(){
+  /* 自愈：若当前学习队列与所选模式（日语/韩语）不一致，自动按当前词库重建，避免旧缓存状态把日语卡显示在韩语模式里 */
+  var _s0=state.session;
+  if(_s0&&Array.isArray(_s0.queue)&&_s0.idx<_s0.queue.length){
+    var _w0=byId(_s0.queue[_s0.idx]);
+    if(_s0.vocab!==curVocab()||!_w0||isKrWord(_w0)!==isKrVocab()){buildSession(true);}
+  }
   var s=state.session,shell=$("#cardShell");
   if(!shell)return;
   renderSide();
@@ -25559,7 +25565,6 @@ function renderStudy(){
       '<div class="word-main">'+esc(w.word)+'</div>'+
       (isKr?krJaLine(w,true):"")+
       (cogOf(w)?'<div class="cog-hint">'+esc(cogOf(w)===2?"日韩同形异义词：写法相近、意思不同":"日韩共享汉字词：读音相近、意思相同")+'</div>':"")+
-      noteBarHtml(w.id)+
       '<div class="flip-hint">轻点卡片空白处 / 按空格 翻面看释义'+(isKr?"、双语例句与实战演练":"")+'</div>'+
       '</div>';
   }else{
