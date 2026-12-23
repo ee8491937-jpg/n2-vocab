@@ -1588,6 +1588,10 @@ html[lang="zh-CN"] .sr-word{
   .brand .sub{max-width:100%;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.45}
   .top-actions{flex:1 1 100%;width:100%;justify-content:flex-end;flex-wrap:wrap}
   .save-pill{max-width:none;margin-right:auto}
+  /* 底部导航：主题里的 13px/大内边距会覆盖手机端，把两字标签挤成竖排；这里统一压回一行 */
+  html[data-theme] .tab,
+  .tab{flex-direction:column;justify-content:center;gap:2px;padding:5px 2px;font-size:10.5px;min-width:0;white-space:nowrap}
+  .tab span{display:block;white-space:nowrap;line-height:1.2}
 }
 
 </style>
